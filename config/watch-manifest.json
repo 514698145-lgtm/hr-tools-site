@@ -394,6 +394,18 @@
       "sha256": "2fa9de07c7422106eabf35860d01b7b2f9dcdd2381e2d763689337c6147c8735"
     },
     {
+      "path": "content/articles/article93.md",
+      "sha256": "17c4d4ef40c335cb784c872e3f36ebabfc263d487856045ab0315db698cf5dd0"
+    },
+    {
+      "path": "content/articles/article94.md",
+      "sha256": "6c083d36077d824a2a4cbd544f43fffb8f5fea982889828647f3752d53f33832"
+    },
+    {
+      "path": "content/articles/article95.md",
+      "sha256": "681c974bbec6430e0b7aefac50d8d5c7e3de56acc3a4ed1eee7b0f8da0d9f514"
+    },
+    {
       "path": "content/articles/editor-example.md",
       "sha256": "6b1dc15d933ce18ce857c9d0aee32e9bdba96226c7b81c2e101b193b3f46a9b9"
     },
@@ -1823,6 +1835,24 @@
     },
     {
       "path": "content/articles/article92.md",
+      "status": "published",
+      "checkedAt": "",
+      "reviewAfter": ""
+    },
+    {
+      "path": "content/articles/article93.md",
+      "status": "published",
+      "checkedAt": "",
+      "reviewAfter": ""
+    },
+    {
+      "path": "content/articles/article94.md",
+      "status": "published",
+      "checkedAt": "",
+      "reviewAfter": ""
+    },
+    {
+      "path": "content/articles/article95.md",
       "status": "published",
       "checkedAt": "",
       "reviewAfter": ""
@@ -6668,6 +6698,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://cwc.gtcfla.edu.cn/info/1068/1654.htm",
+      "files": [
+        "content/articles/article93.md"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
       "url": "https://czj.cq.gov.cn/zwgk_268/fdzdgknr/lzyj/fl/202310/t20231019_12448584.html",
       "files": [
         "content/articles/article87.md"
@@ -6716,6 +6754,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5196775/content.html",
+      "files": [
+        "content/articles/article93.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5195227/content.html",
       "files": [
         "content/articles/article29.md",
@@ -6727,7 +6773,8 @@
     {
       "url": "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5250797/content.html",
       "files": [
-        "content/articles/article8.md"
+        "content/articles/article8.md",
+        "content/articles/article94.md"
       ],
       "discovery": false,
       "authority": "official-domain"
@@ -6981,6 +7028,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://guangxi.chinatax.gov.cn/nsfw/nszx/rdwd/202307/t20230718_389770.html",
+      "files": [
+        "content/articles/article93.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://guangxi.chinatax.gov.cn/xwdt/swxw/202611/t20261126_443824.html",
       "files": [
         "content/articles/article87.md"
@@ -7073,6 +7128,22 @@
       "files": [
         "content/policies/annual-leave-proration.md",
         "content/policies/annual-leave.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://hrss.suzhou.gov.cn/jsszhrss/12333rdzx/202602/c357590faf69475bbdf8c07f0e012076.shtml",
+      "files": [
+        "content/articles/article95.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://hrss.suzhou.gov.cn/jsszhrss/qxdt/202611/3cbd490967184428bf5745e7b7f0351d.shtml",
+      "files": [
+        "content/articles/article95.md"
       ],
       "discovery": false,
       "authority": "official-domain"
@@ -7773,6 +7844,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://rsj.xuancheng.gov.cn/Content/show/1736498.html",
+      "files": [
+        "content/articles/article94.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://rst.fj.gov.cn/zw/zfxxgk/zfxxgkml/zyywgz/jycj/202408/t20240828_6507731.htm",
       "files": [
         "content/articles/article31.md"
@@ -8039,6 +8118,14 @@
       "authority": "manual-verification-required"
     },
     {
+      "url": "https://weda.wuhu.gov.cn/zwgk/tzgg/18554648.html",
+      "files": [
+        "content/articles/article94.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://www.12333.gov.cn/",
       "files": [
         "public/data/official-sites.json"
@@ -8061,6 +8148,14 @@
       ],
       "discovery": false,
       "authority": "manual-verification-required"
+    },
+    {
+      "url": "https://www.ahyeji.gov.cn/zwzx/gsgg/26614693.html",
+      "files": [
+        "content/articles/article94.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
     },
     {
       "url": "https://www.aippt.cn/template/excel/detail/4877.html",
@@ -8138,6 +8233,14 @@
       "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202611/t20261103_4930297.html",
       "files": [
         "content/articles/article46.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202611/t20261130_4960593.html",
+      "files": [
+        "content/articles/article93.md"
       ],
       "discovery": false,
       "authority": "official-domain"
@@ -9019,6 +9122,7 @@
         "content/articles/article69.md",
         "content/articles/article72.md",
         "content/articles/article76.md",
+        "content/articles/article95.md",
         "content/policies/probation-dismissal.md",
         "content/policies/probation-limit.md",
         "content/policies/severance-basis.md"
@@ -9241,6 +9345,14 @@
       "files": [
         "content/policies/jiangsu-social-base-2026.md",
         "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
+      "url": "https://www.sipspf.org.cn/upload/1/editor/1765417246617.pdf",
+      "files": [
+        "content/articles/article95.md"
       ],
       "discovery": false,
       "authority": "manual-verification-required"
@@ -9500,6 +9612,14 @@
       "url": "https://www.wuhan.gov.cn/hdjl/rdhy/202611/t20261104_2874163.shtml",
       "files": [
         "content/articles/article81.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://www.wuhe.gov.cn/xwzx/tzgg/81386041.html",
+      "files": [
+        "content/articles/article94.md"
       ],
       "discovery": false,
       "authority": "official-domain"
