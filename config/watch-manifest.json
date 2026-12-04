@@ -42,6 +42,18 @@
       "sha256": "0f5f89e0d23afa24b64b3ba7f02093f36652260160781315da698c00c74e02f9"
     },
     {
+      "path": "content/articles/article102.md",
+      "sha256": "acfff873e1d48bb14b1cffccfa54d7f61661a290aa129ecc892ea2b5ce3eb6ee"
+    },
+    {
+      "path": "content/articles/article103.md",
+      "sha256": "b2d22344f1f98320527e17cf9c22062b5bae6bbcffd2f289e910636670d69c1b"
+    },
+    {
+      "path": "content/articles/article104.md",
+      "sha256": "c1c4b33c1485430e4c0a7d3a996d2ffb1c2ca3906f33baea2892beb0d76240f6"
+    },
+    {
       "path": "content/articles/article11.md",
       "sha256": "0124e25ebb1435d6c64799eda6ea8eb72997fb00f905767aec36fd08b9bee20a"
     },
@@ -1331,6 +1343,24 @@
     },
     {
       "path": "content/articles/article101.md",
+      "status": "published",
+      "checkedAt": "",
+      "reviewAfter": ""
+    },
+    {
+      "path": "content/articles/article102.md",
+      "status": "published",
+      "checkedAt": "",
+      "reviewAfter": ""
+    },
+    {
+      "path": "content/articles/article103.md",
+      "status": "published",
+      "checkedAt": "",
+      "reviewAfter": ""
+    },
+    {
+      "path": "content/articles/article104.md",
       "status": "published",
       "checkedAt": "",
       "reviewAfter": ""
@@ -6374,6 +6404,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://career.jnu.edu.cn/2025/0616/c28835a838352/page.htm",
+      "files": [
+        "content/articles/article104.md"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
       "url": "https://chinajob.mohrss.gov.cn/",
       "files": [
         "public/data/official-sites.json"
@@ -6686,6 +6724,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://chinajob.mohrss.gov.cn/c/2026-12-03/655013.shtml",
+      "files": [
+        "content/articles/article104.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://chinajob.mohrss.gov.cn/h5/c/2021-07-16/315319.shtml",
       "files": [
         "content/policies/electronic-labor-contract.md"
@@ -6756,6 +6802,14 @@
       ],
       "discovery": false,
       "authority": "official-domain"
+    },
+    {
+      "url": "https://cjxy.ylvtc.cn/info/1012/11795.htm",
+      "files": [
+        "content/articles/article103.md"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
     },
     {
       "url": "https://cwc.gtcfla.edu.cn/info/1068/1654.htm",
@@ -7621,6 +7675,14 @@
       "authority": "manual-verification-required"
     },
     {
+      "url": "https://ncuky.edu.cn/lgxkb/info/1067/1939.htm",
+      "files": [
+        "content/articles/article104.md"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
       "url": "https://neimenggu.chinatax.gov.cn/nmgzzqswj/msxxgkml_19393/eedssswj/202603/t20260317_892196.html",
       "files": [
         "content/policies/annual-bonus-tax.md"
@@ -8096,6 +8158,38 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://rst.xinjiang.gov.cn/xjrst/c112485/202612/cacca3c9ad7f418e943bb94ec008fa1d.shtml",
+      "files": [
+        "content/articles/article103.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://rst.xinjiang.gov.cn/xjrst/c112487/202603/28fe671484c242b3adef4d00133538ee.shtml",
+      "files": [
+        "content/articles/article103.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://rst.xinjiang.gov.cn/xjrst/c112675/202301/3b320fe178b64426974c4e34c5812453.shtml",
+      "files": [
+        "content/articles/article103.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://sbs.mof.gov.cn/zxzyzf/jybzzj/202601/t20260119_3982161.htm",
+      "files": [
+        "content/articles/article102.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://sdjy.shunde.gov.cn/index.php/index/policy/detail.html?columnName=%E6%94%BF%E7%AD%96%E6%B3%95%E8%A7%84&id=3590",
       "files": [
         "public/assets/city-policies.js"
@@ -8445,6 +8539,14 @@
       "url": "https://www.beijing.gov.cn/zhengce/gwywj/201001/t20100101_781119.html",
       "files": [
         "content/policies/pension-transfer.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://www.beijing.gov.cn/zhengce/gwywj/201905/t20190522_61354.html",
+      "files": [
+        "content/articles/article104.md"
       ],
       "discovery": false,
       "authority": "official-domain"
@@ -9677,6 +9779,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://www.taizhou.gov.cn/zmhd/dwzsk/jysb/art/2024/art_14c7075dc7124b15930ea5ffa11a8eb4.html",
+      "files": [
+        "content/articles/article102.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://www.tcdj.gov.cn/phone/info_50813.aspx",
       "files": [
         "content/articles/article86.md"
@@ -9849,6 +9959,14 @@
       "url": "https://www.wuxi.gov.cn/gjj/doc/2026/08/05/4814421.shtml",
       "files": [
         "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://www.xinghua.gov.cn/xwzx/xzgg/art/2026/art_774ba94e75ab4b3aa8a7b3ae61734728.html",
+      "files": [
+        "content/articles/article102.md"
       ],
       "discovery": false,
       "authority": "official-domain"
