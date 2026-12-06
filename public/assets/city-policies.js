@@ -130,9 +130,17 @@ record(['惠州'],{unemploymentMin:1850,unemploymentMax:28710},hzSocial,'2026-07
 record(['惠州'],{unemploymentMin:2040,unemploymentMax:28710},hzSocial,'2026-09','2026-12');
 // The medical schedule and its footnotes are separate from the social fee table.
 const hzMedical=source('惠州税务、医保：2026职工医保费率费基表（图片正文）','https://guangdong.chinatax.gov.cn/gdsw/hzsw_gkwj/2025-12/11/content_e5065243847d4b23a370554853ced49c.shtml');
-record(['惠州'],{medicalMin:4463,medicalMax:22315,birthC:0,medicalExtraC:0},hzMedical,'2026-01','2026-12');
-planRecord('惠州','hzAccount',{medicalP:2,medicalC:5.6},hzMedical,'2026-01','2026-12');
-planRecord('惠州','hzSingle',{medicalP:0,medicalC:4},hzMedical,'2026-01','2026-12');
+record(['惠州'],{medicalMin:4463,medicalMax:22315,birthC:0,medicalExtraC:0},hzMedical,'2026-01','2026-11');
+planRecord('惠州','hzAccount',{medicalP:2,medicalC:5.6},hzMedical,'2026-01','2026-11');
+planRecord('惠州','hzSingle',{medicalP:0,medicalC:4},hzMedical,'2026-01','2026-11');
+const hzMedicalDecember=source('惠州医保：2026年12月医保、生育及长护险执行表（惠东融媒转载）','https://m.itouchtv.cn/article/8cf8eb7f895afb5fd9204a4ae3bdd134');
+const hzLongTermCare=source('惠医保规〔2026〕3号：职工长护险及医保单位费率调整','https://www.huizhou.gov.cn/zfxxgkml/hzsylbzj/bmwj/bmwj/content/post_5892398.html');
+record(['惠州'],{medicalMin:4463,medicalMax:22315,birthC:0,medicalExtraC:0},hzMedicalDecember,'2026-12','2026-12');
+planRecord('惠州','hzAccount',{medicalP:2},hzMedicalDecember,'2026-12','2026-12');
+planRecord('惠州','hzSingle',{medicalP:0},hzMedicalDecember,'2026-12','2026-12');
+record(['惠州'],{longTermCareP:.15,longTermCareC:.15},hzLongTermCare,'2026-12','2031-11');
+planRecord('惠州','hzAccount',{medicalC:5.45},hzLongTermCare,'2026-12','2031-11');
+planRecord('惠州','hzSingle',{medicalC:3.85},hzLongTermCare,'2026-12','2031-11');
 // The separate large-medical contribution uses a fixed 7438 base, not medicalWage.
 // Its actual assessed amount stays a required unknown fixed fee until supplied.
 const zqTable=source('肇庆税务：2026年9月更新费基费率表，医保与失业分险种','https://guangdong.chinatax.gov.cn/gdsw/zqsw_sbfblzn/2026-08/31/content_97d444fdf12346508080c6bfea137c25.shtml');
@@ -170,7 +178,10 @@ policyNote('杭州','住房公积金上限42151元；杭州市区下限2660元�
 policyNote('温州','住房公积金上限32964元；鹿城、龙湾、瓯海、洞头及海洋经济发展示范区下限2660元，乐清、瑞安2430元，其余相关县（市）2180元。按单位所在地及本人核定基数填写。',wenzhouFund,'2026-07','2027-06');
 policyNote('惠州','住房公积金：上限34290元，缴存比例5%—12%。当月下限与人员过渡口径请按公积金经办核定，填写本人已核定基数。',hzFund,'2026-07','2027-06');
 policyNote('惠州','普通企业工伤按职工工资总额及单位核定费率计缴。当地表中5521—27603元为特定人员对应范围，请按员工实际计缴口径填入基数。',hzSocial,'2026-01','2026-12');
-policyNote('惠州','医保单位费率已含生育0.5%，不要重复加收。大额医疗费用补助另按7438元基数、单位0.1%核定，请在“公司固定附加费（月）”填实际应缴金额，不按员工医保工资另乘0.1%。',hzMedical,'2026-01','2026-12');
+const hzMedicalExtraNote='大额医疗费用补助另按7438元基数、单位0.1%核定，请在“公司固定附加费（月）”填实际应缴金额。';
+policyNote('惠州','医保单位费率已含生育0.5%。'+hzMedicalExtraNote,hzMedical,'2026-01','2026-11');
+policyNote('惠州','12月职工医保及长护险按本人月工资收入核定基数。与社保缴费工资不同时，请填写医保缴费工资。'+hzMedicalExtraNote,hzMedicalDecember,'2026-12','2026-12');
+policyNote('惠州','2026年12月起，单位和在职职工各按医保基数缴0.15%长护险，已自动计入，请勿重复填写。单位基本医保费率已含生育0.5%。',hzLongTermCare,'2026-12','2031-11');
 policyNote('保定','公积金下限分地区为2380或2230元，按所属区县填写已核定基数；24345元上限不适用于定州或雄安。',bdFund,'2026-07','2027-06');
 policyNote('雄安新区','公积金下限2380元；一般单位上限31267元，北京非首都功能疏解单位及个人上限按北京标准另核。未区分单位类型，不自动采用同一上限，请填已核定基数。',xaFund,'2026-07','2027-06');
 // Audited observations are retained, but unofficial reposts no longer drive calculations.

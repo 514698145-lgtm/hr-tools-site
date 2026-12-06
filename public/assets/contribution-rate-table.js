@@ -18,6 +18,10 @@ export function contributionRateRows({d,p,bases,range,extra=false}){
  const selected=rows.filter(r=>extra?['医疗附加','大额医疗互助','补充公积金'].includes(r[0]):!['医疗附加','大额医疗互助','补充公积金'].includes(r[0]));
  let html=selected.map(([name,personal,company,k])=>`<tr><th scope="row">${name}</th><td>${personal}</td><td>${company}</td><td>${/待|缺/.test(range(k))?`<span class="rate-policy-gap">${esc(range(k))}</span>`:esc(range(k))}</td><td>${base(k)}</td></tr>`).join('');
  if(!extra)return html;
+ if(p.values.longTermCareP!==undefined||p.values.longTermCareC!==undefined){
+  const rate=key=>p.values[key]===undefined?'待补充':esc(p.values[key])+'%';
+  html+=`<tr><th scope="row">长期护理保险</th><td>${rate('longTermCareP')}</td><td>${rate('longTermCareC')}</td><td colspan="2">沿用本次医保基数</td></tr>`;
+ }
  html+=`<tr><th scope="row">固定附加费 / 月</th><td>${edit('fixedP','元')}</td><td>${edit('fixedC','元')}</td><td colspan="2">月额，不乘基数</td></tr>`;
  for(const [name,a,b] of [['其他社保费用','otherSocialP','otherSocialC'],['其他公积金','otherFundP','otherFundC']])html+=`<tr class="rate-extra"><th scope="row">${name}</th><td>${edit(a,'元')}</td><td>${edit(b,'元')}</td><td colspan="2">选填，仅填尚未计入的月额</td></tr>`;
  const rounding=present('fundRounding')?d.fundRounding:p.values.fundRounding;

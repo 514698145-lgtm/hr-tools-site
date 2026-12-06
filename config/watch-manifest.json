@@ -439,7 +439,7 @@
     },
     {
       "path": "content/articles/article99.md",
-      "sha256": "0c6f38b30676ca7a75b6d0fd4fa7179988b3c1649359d46e0d21ac4cc06498ea"
+      "sha256": "b08824905d3e590bafefe6e6986120c79e2893c77559dc86c817737dcdd01e13"
     },
     {
       "path": "content/articles/editor-example.md",
@@ -667,7 +667,7 @@
     },
     {
       "path": "public/assets/city-policies.js",
-      "sha256": "4068f3dae65445aca856994fbdda296741b142d16059707f687fca62a0551a82"
+      "sha256": "16743c8d90b7a81a918ce196ecde5e4c4b6ffafcd4a406f268aa33d8f2d27a07"
     },
     {
       "path": "public/assets/contact-widget.css",
@@ -683,11 +683,11 @@
     },
     {
       "path": "public/assets/contribution-engine.js",
-      "sha256": "c94ad5e8c5fc6caea6a8a92445a42d2574b7aacb0bf1bf9bb6689c572f28068f"
+      "sha256": "85366359ae07794d2bb3dd4720d98503567667a938543cc70028eba7063e4fed"
     },
     {
       "path": "public/assets/contribution-rate-table.js",
-      "sha256": "4981b679bf3f9d7180f542b011d1b5d5bbfac00352ff5f392bfbc9f477b7d561"
+      "sha256": "3922392572c7dc5500ec88452d5a0b4c17f9b5f62b10b078ccdb717207e0b7f9"
     },
     {
       "path": "public/assets/date-tools.js",
@@ -4855,7 +4855,7 @@
         "url": "https://guangdong.chinatax.gov.cn/gdsw/hzsw_gkwj/2025-12/11/content_e5065243847d4b23a370554853ced49c.shtml"
       },
       "from": "2026-01",
-      "to": "2026-12",
+      "to": "2026-11",
       "status": "已核验"
     },
     {
@@ -4869,7 +4869,7 @@
         "url": "https://guangdong.chinatax.gov.cn/gdsw/hzsw_gkwj/2025-12/11/content_e5065243847d4b23a370554853ced49c.shtml"
       },
       "from": "2026-01",
-      "to": "2026-12",
+      "to": "2026-11",
       "status": "已核验",
       "plan": "hzAccount"
     },
@@ -4884,7 +4884,93 @@
         "url": "https://guangdong.chinatax.gov.cn/gdsw/hzsw_gkwj/2025-12/11/content_e5065243847d4b23a370554853ced49c.shtml"
       },
       "from": "2026-01",
+      "to": "2026-11",
+      "status": "已核验",
+      "plan": "hzSingle"
+    },
+    {
+      "city": "惠州",
+      "values": {
+        "medicalMin": 4463,
+        "medicalMax": 22315,
+        "birthC": 0,
+        "medicalExtraC": 0
+      },
+      "source": {
+        "label": "惠州医保：2026年12月医保、生育及长护险执行表（惠东融媒转载）",
+        "url": "https://m.itouchtv.cn/article/8cf8eb7f895afb5fd9204a4ae3bdd134"
+      },
+      "from": "2026-12",
       "to": "2026-12",
+      "status": "已核验"
+    },
+    {
+      "city": "惠州",
+      "values": {
+        "medicalP": 2
+      },
+      "source": {
+        "label": "惠州医保：2026年12月医保、生育及长护险执行表（惠东融媒转载）",
+        "url": "https://m.itouchtv.cn/article/8cf8eb7f895afb5fd9204a4ae3bdd134"
+      },
+      "from": "2026-12",
+      "to": "2026-12",
+      "status": "已核验",
+      "plan": "hzAccount"
+    },
+    {
+      "city": "惠州",
+      "values": {
+        "medicalP": 0
+      },
+      "source": {
+        "label": "惠州医保：2026年12月医保、生育及长护险执行表（惠东融媒转载）",
+        "url": "https://m.itouchtv.cn/article/8cf8eb7f895afb5fd9204a4ae3bdd134"
+      },
+      "from": "2026-12",
+      "to": "2026-12",
+      "status": "已核验",
+      "plan": "hzSingle"
+    },
+    {
+      "city": "惠州",
+      "values": {
+        "longTermCareP": 0.15,
+        "longTermCareC": 0.15
+      },
+      "source": {
+        "label": "惠医保规〔2026〕3号：职工长护险及医保单位费率调整",
+        "url": "https://www.huizhou.gov.cn/zfxxgkml/hzsylbzj/bmwj/bmwj/content/post_5892398.html"
+      },
+      "from": "2026-12",
+      "to": "2031-11",
+      "status": "已核验"
+    },
+    {
+      "city": "惠州",
+      "values": {
+        "medicalC": 5.45
+      },
+      "source": {
+        "label": "惠医保规〔2026〕3号：职工长护险及医保单位费率调整",
+        "url": "https://www.huizhou.gov.cn/zfxxgkml/hzsylbzj/bmwj/bmwj/content/post_5892398.html"
+      },
+      "from": "2026-12",
+      "to": "2031-11",
+      "status": "已核验",
+      "plan": "hzAccount"
+    },
+    {
+      "city": "惠州",
+      "values": {
+        "medicalC": 3.85
+      },
+      "source": {
+        "label": "惠医保规〔2026〕3号：职工长护险及医保单位费率调整",
+        "url": "https://www.huizhou.gov.cn/zfxxgkml/hzsylbzj/bmwj/bmwj/content/post_5892398.html"
+      },
+      "from": "2026-12",
+      "to": "2031-11",
       "status": "已核验",
       "plan": "hzSingle"
     },
@@ -4920,9 +5006,33 @@
         "url": "https://guangdong.chinatax.gov.cn/gdsw/hzsw_gkwj/2025-12/11/content_e5065243847d4b23a370554853ced49c.shtml"
       },
       "from": "2026-01",
+      "to": "2026-11",
+      "status": "已核验",
+      "note": "医保单位费率已含生育0.5%。大额医疗费用补助另按7438元基数、单位0.1%核定，请在“公司固定附加费（月）”填实际应缴金额。"
+    },
+    {
+      "city": "惠州",
+      "values": {},
+      "source": {
+        "label": "惠州医保：2026年12月医保、生育及长护险执行表（惠东融媒转载）",
+        "url": "https://m.itouchtv.cn/article/8cf8eb7f895afb5fd9204a4ae3bdd134"
+      },
+      "from": "2026-12",
       "to": "2026-12",
       "status": "已核验",
-      "note": "医保单位费率已含生育0.5%，不要重复加收。大额医疗费用补助另按7438元基数、单位0.1%核定，请在“公司固定附加费（月）”填实际应缴金额，不按员工医保工资另乘0.1%。"
+      "note": "12月职工医保及长护险按本人月工资收入核定基数。与社保缴费工资不同时，请填写医保缴费工资。大额医疗费用补助另按7438元基数、单位0.1%核定，请在“公司固定附加费（月）”填实际应缴金额。"
+    },
+    {
+      "city": "惠州",
+      "values": {},
+      "source": {
+        "label": "惠医保规〔2026〕3号：职工长护险及医保单位费率调整",
+        "url": "https://www.huizhou.gov.cn/zfxxgkml/hzsylbzj/bmwj/bmwj/content/post_5892398.html"
+      },
+      "from": "2026-12",
+      "to": "2031-11",
+      "status": "已核验",
+      "note": "2026年12月起，单位和在职职工各按医保基数缴0.15%长护险，已自动计入，请勿重复填写。单位基本医保费率已含生育0.5%。"
     },
     {
       "city": "东莞",
@@ -7659,6 +7769,15 @@
       "authority": "manual-verification-required"
     },
     {
+      "url": "https://m.itouchtv.cn/article/8cf8eb7f895afb5fd9204a4ae3bdd134",
+      "files": [
+        "content/articles/article99.md",
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
       "url": "https://m.onlinedown.net/soft/10023116.htm",
       "files": [
         "public/data/hr-template-manifest.json"
@@ -8893,7 +9012,8 @@
     {
       "url": "https://www.huizhou.gov.cn/zfxxgkml/hzsylbzj/bmwj/bmwj/content/post_5892398.html",
       "files": [
-        "content/articles/article99.md"
+        "content/articles/article99.md",
+        "public/assets/city-policies.js"
       ],
       "discovery": false,
       "authority": "official-domain"

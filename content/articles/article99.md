@@ -17,6 +17,7 @@ shareImage: /media/editorial/article12/digital-workspace.jpg
 relatedTools: []
 sources:
 - https://www.huizhou.gov.cn/zfxxgkml/hzsylbzj/bmwj/bmwj/content/post_5892398.html
+- https://m.itouchtv.cn/article/8cf8eb7f895afb5fd9204a4ae3bdd134
 - https://guangdong.chinatax.gov.cn/gdsw/hzsw_tzgg/2026-11/30/content_b103276aedbe492990538b5a7268ddb1.shtml
 - https://www.nhsa.gov.cn/art/2026/11/13/art_14_23377.html
 seoTitle: 惠州12月开征职工长护险，HR怎样核对医保费率和工资扣款？
@@ -32,6 +33,8 @@ seoDescription: 惠州2026年12月启动职工长期护理保险征缴，2027年
 按实施办法第三十七条，统账结合职工医保的单位费率从5.6%调至5.45%，含0.5%生育保险。单建统筹职工医保的单位费率从4%调至3.85%，同样含0.5%生育保险。单位长护险费率为0.15%。同等基数下，以上两项合计与调整前对应的单位医保费率相同。整张企业社保账单还可能因人数、缴费基数及补差变化而变动，需看实际申报。
 
 例如仅作对账演示，某统账结合职工的当期医保缴费基数为8000元，按比例计算，单位医保对应436元，单位长护险对应12元，合计448元。员工个人新增长护险对应12元，应与实际系统明细和取整口径复核。批量核薪可在[工资核对表](/templates/payroll-check/)中单列个人代扣，单位部分按财务核对所需项目记录。
+
+惠州医保发布的12月执行表列明，单位在职职工的医保和长护险共用4,463–22,315元的月缴费基数范围。使用[惠州12月五险一金计算器](/tools/five-insurances-housing-fund/?city=%E6%83%A0%E5%B7%9E&month=2026-12)，选实际参保类型即可分别核算个人和单位的医保、长护险费用。
 
 ![木桌上有笔记本电脑、手机、笔和翻开的记事本](/media/editorial/article12/digital-workspace.jpg)
 
@@ -72,5 +75,6 @@ seoDescription: 惠州2026年12月启动职工长期护理保险征缴，2027年
 ## 资料来源
 
 - 《惠州市长期护理保险实施办法》（惠医保规〔2026〕3号）。
+- 惠州医保发布的《2026年12月惠州市医疗（生育）保险、长期护理保险费率费基执行标准》（惠东融媒转载）。
 - 国家税务总局惠州市税务局关于暂停办理职工社会保险费业务的通告（2026年第3号）。
 - 国家医保局2026年11月13日公开刊载的长期护理保险居家服务实践。

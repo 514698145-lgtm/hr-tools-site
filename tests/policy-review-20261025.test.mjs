@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {cityPolicy} from '../public/assets/city-policies.js';
 import {contributionBases} from '../public/assets/contribution-engine.js';
 import {calculate,calculateBatch} from '../public/assets/calculators.js';
+import {contributionRateRows} from '../public/assets/contribution-rate-table.js';
 const id='five-insurances-housing-fund';
 
 test('浙江医保历史月份不倒套，嘉兴按市办法从11月核定',()=>{
@@ -60,6 +61,36 @@ test('惠州失业保险分三个缴费时段，公积金不采用最低工资�
  }
  assert.equal(cityPolicy('惠州','2026-12').values.fundMin,undefined);
  assert.equal(cityPolicy('惠州','2026-12').values.injuryMin,undefined);
+});
+
+test('惠州职工医保在12月换档，长护险与医保共用基数并分别计入个人和公司',()=>{
+ for(const [medicalPlan,personal,novemberCompany,decemberCompany] of [
+  ['hzAccount',200,560,545],['hzSingle',0,400,385]
+ ]){
+  const d={city:'惠州',month:'2026-12',wage:10000,medicalPlan,fixedC:7.44};
+  const november=calculate(id,{...d,month:'2026-11'}).contribution;
+  assert.equal(november.rows.find(x=>x.label==='医疗保险').company,novemberCompany);
+  assert.ok(!november.rows.some(x=>x.label==='长期护理保险'));
+  const result=calculate(id,d), contribution=result.contribution;
+  const row=label=>contribution.rows.find(x=>x.label===label);
+  assert.deepEqual([row('医疗保险').personal,row('医疗保险').company],[personal,decemberCompany]);
+  assert.deepEqual(row('长期护理保险'),{label:'长期护理保险',base:10000,personalRate:.15,companyRate:.15,personal:15,company:15});
+  assert.equal(row('生育保险（单列部分）').company,0);
+  assert.equal(row('固定附加费').company,7.44);
+  assert.equal(contribution.company,november.company);
+  assert.equal(contribution.personal,november.personal+15);
+  assert.deepEqual(calculateBatch(id,[d])[0].result,result);
+  assert.equal(cityPolicy('惠州','2027-01',d).values.medicalMin,undefined);
+ }
+ const d={city:'惠州',month:'2026-12',wage:10000};
+ const p=cityPolicy(d.city,d.month,d);
+ assert.equal(p.values.medicalC,undefined);
+ const bases=contributionBases(d,p);
+ assert.match(contributionRateRows({d,p,bases,range:()=>'',extra:true}),/长期护理保险<\/th><td>0\.15%<\/td><td>0\.15%<\/td>/);
+ for(const [medicalWage,base,amount] of [[1000,4463,6.69],[30000,22315,33.47]]){
+  const row=calculate(id,{...d,medicalWage}).contribution.rows.find(x=>x.label==='长期护理保险');
+  assert.deepEqual([row.base,row.personal,row.company],[base,amount,amount]);
+ }
 });
 
 test('江门缴存参数分期间生效，支持单位与个人比例分开并校验高低',()=>{

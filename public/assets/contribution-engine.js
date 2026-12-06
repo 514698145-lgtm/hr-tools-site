@@ -38,6 +38,9 @@ export function calculateContribution(d){
  const round=n=>Math.round((n+Number.EPSILON)*100)/100;const bases=contributionBases(d,p),base=Object.fromEntries(Object.entries(bases).map(([k,x])=>[k,x.value]));
  const rows=[];const add=(label,b,a,c,precision=2)=>{const amount=rate=>rate===0?0:!Number.isFinite(b)||!Number.isFinite(rate)||!Number.isFinite(precision)?null:Math.round((b*rate/100+Number.EPSILON)*10**precision)/10**precision;rows.push({label,base:b??null,personalRate:a??null,companyRate:c??null,personal:amount(a),company:amount(c)});};
  add('养老保险',base.pension,v.pensionP,v.pensionC);add('医疗保险',base.medical,v.medicalP,v.medicalC);add('医疗附加',base.medical,0,v.medicalExtraC);add('生育保险（单列部分）',base.medical,0,v.birthC);add('失业保险',base.unemployment,v.unemploymentP,v.unemploymentC);add('工伤保险',base.injury,0,d.injuryRate);add('住房公积金',base.fund,d.fundRate,d.fundCompanyRate??d.fundRate,Number(v.fundRounding));if(d.city==='上海')add('补充公积金',base.fund,d.supplementRate??0,d.supplementRate??0,Number(v.fundRounding));rows.push({label:'固定附加费',base:null,personalRate:null,companyRate:null,personal:v.fixedP??null,company:v.fixedC??null});
+ if(p.values.longTermCareP!==undefined||p.values.longTermCareC!==undefined){
+  add('长期护理保险',base.medical,p.values.longTermCareP,p.values.longTermCareC);
+ }
  if(d.otherSocialP!==undefined||d.otherSocialC!==undefined)rows.push({label:'其他已核定社保附加费（手填）',base:null,personalRate:null,companyRate:null,personal:d.otherSocialP??0,company:d.otherSocialC??0});
  if(d.otherFundP!==undefined||d.otherFundC!==undefined)rows.push({label:'其他已核定公积金（手填）',base:null,personalRate:null,companyRate:null,personal:d.otherFundP??0,company:d.otherFundC??0});
  if(d.city==='北京'){rows.find(r=>r.label==='医疗附加').label='大额医疗互助（单位比例）';rows.find(r=>r.label==='固定附加费').label='大额医疗互助等固定缴费';}
