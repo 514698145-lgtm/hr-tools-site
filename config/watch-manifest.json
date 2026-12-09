@@ -82,6 +82,18 @@
       "sha256": "da80a558a0e94356f2572e097b42a16e5484d8c476010d38ea034697055eb8c4"
     },
     {
+      "path": "content/articles/article111.md",
+      "sha256": "52537d1fa4f6a5c253043e9d56a9c84e4e8f4e8486334c870997863ff8a8419f"
+    },
+    {
+      "path": "content/articles/article112.md",
+      "sha256": "8cf810afb7872118811068e25b26449551dd39eb0e4c9542af8fe07354eb456e"
+    },
+    {
+      "path": "content/articles/article113.md",
+      "sha256": "7078a580ab31888c5657b96b81dd56986e7d1f11bcf7c9720b196c29d62b3b52"
+    },
+    {
       "path": "content/articles/article12.md",
       "sha256": "b86d56376c3d0ce07658fde9126618d40fdd91b4212e96a04456b50a67e31324"
     },
@@ -1427,6 +1439,24 @@
     },
     {
       "path": "content/articles/article110.md",
+      "status": "published",
+      "checkedAt": "",
+      "reviewAfter": ""
+    },
+    {
+      "path": "content/articles/article111.md",
+      "status": "published",
+      "checkedAt": "",
+      "reviewAfter": ""
+    },
+    {
+      "path": "content/articles/article112.md",
+      "status": "published",
+      "checkedAt": "",
+      "reviewAfter": ""
+    },
+    {
+      "path": "content/articles/article113.md",
       "status": "published",
       "checkedAt": "",
       "reviewAfter": ""
@@ -6974,6 +7004,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://chinajob.mohrss.gov.cn/h5/c/2026-12-08/658608.shtml",
+      "files": [
+        "content/articles/article112.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://chrm.mohrss.gov.cn/announcement/中共中央组织部-人力资源社会保障部等五部门关-2/",
       "files": [
         "content/articles/article41.md"
@@ -7044,6 +7082,22 @@
       ],
       "discovery": false,
       "authority": "official-domain"
+    },
+    {
+      "url": "https://epaper.ahgrrb.com/data/attached/pdf/2020/06/08/20200608082900_220560.pdf",
+      "files": [
+        "content/articles/article111.md"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pad/con/202609/29/content_340171.html",
+      "files": [
+        "content/articles/article113.md"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
     },
     {
       "url": "https://fgk.chinatax.gov.cn/",
@@ -7838,6 +7892,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://jx.people.com.cn/n2/2026/1105/c186330-41742170.html",
+      "files": [
+        "content/articles/article112.md"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
       "url": "https://liaoning.chinatax.gov.cn/art/2026/10/23/art_316_177496.html",
       "files": [
         "content/articles/article26.md"
@@ -7964,6 +8026,14 @@
         "public/data/official-sites.json"
       ],
       "discovery": true,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://rlsbj.cq.gov.cn/zwgk_182/fdzdgknr/lzyj/rsbgz/202103/t20210305_8969112.html",
+      "files": [
+        "content/articles/article111.md"
+      ],
+      "discovery": false,
       "authority": "official-domain"
     },
     {
@@ -8242,9 +8312,25 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://rsj.sjz.gov.cn/atm/7/20220324112020438.pdf",
+      "files": [
+        "content/articles/article112.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://rsj.weihai.gov.cn/attach/0/8f86609dffe945b0a6e89fce657aba77.pdf",
       "files": [
         "content/articles/article108.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://rsj.wuhu.gov.cn/xwzx/tzgg/8972777.html",
+      "files": [
+        "content/articles/article111.md"
       ],
       "discovery": false,
       "authority": "official-domain"
@@ -8588,8 +8674,17 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://sygjj.shenyang.gov.cn/zcfg/202611/t20261106_5114173.html",
+      "files": [
+        "content/articles/article113.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://sygjj.shenyang.gov.cn/zwgknew/fdzdgknr/zcjd_1/202611/t20261106_5114100.html",
       "files": [
+        "content/articles/article113.md",
         "content/articles/article96.md"
       ],
       "discovery": false,
@@ -8690,6 +8785,14 @@
       ],
       "discovery": false,
       "authority": "manual-verification-required"
+    },
+    {
+      "url": "https://www.ahlx.gov.cn/Content/show/1739331.html",
+      "files": [
+        "content/articles/article111.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
     },
     {
       "url": "https://www.ahyeji.gov.cn/zwzx/gsgg/26614693.html",
@@ -8815,6 +8918,14 @@
       "url": "https://www.beijing.gov.cn/zhengce/gwywj/201001/t20100101_781119.html",
       "files": [
         "content/policies/pension-transfer.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://www.beijing.gov.cn/zhengce/gwywj/201105/t20110506_780976.html",
+      "files": [
+        "content/articles/article111.md"
       ],
       "discovery": false,
       "authority": "official-domain"
@@ -9878,6 +9989,22 @@
       "url": "https://www.shantou.gov.cn/stsshbxjj/zwgk/content/post_2508025.html",
       "files": [
         "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://www.shenyang.gov.cn/zwgk/zwdt/bmdt/202612/t20261205_5128643.html",
+      "files": [
+        "content/articles/article113.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://www.shenyang.gov.cn/zwgk/zwdt/bxgz/202612/t20261208_5129598.html",
+      "files": [
+        "content/articles/article113.md"
       ],
       "discovery": false,
       "authority": "official-domain"
