@@ -94,6 +94,18 @@
       "sha256": "7078a580ab31888c5657b96b81dd56986e7d1f11bcf7c9720b196c29d62b3b52"
     },
     {
+      "path": "content/articles/article114.md",
+      "sha256": "11792d8fdde21d7f5aace9e139b2aef31adfeed56136cff3f16cd683a4d64f88"
+    },
+    {
+      "path": "content/articles/article115.md",
+      "sha256": "271618c07c7bd7527792f5c9e6fd0db5a4ce6f292b78d8df10ad12680cfafb44"
+    },
+    {
+      "path": "content/articles/article116.md",
+      "sha256": "24eefa6361309e4e96ff876b4016b5648daef1abe0ebaabaa54fe70586a1fd64"
+    },
+    {
       "path": "content/articles/article12.md",
       "sha256": "b86d56376c3d0ce07658fde9126618d40fdd91b4212e96a04456b50a67e31324"
     },
@@ -1457,6 +1469,24 @@
     },
     {
       "path": "content/articles/article113.md",
+      "status": "published",
+      "checkedAt": "",
+      "reviewAfter": ""
+    },
+    {
+      "path": "content/articles/article114.md",
+      "status": "published",
+      "checkedAt": "",
+      "reviewAfter": ""
+    },
+    {
+      "path": "content/articles/article115.md",
+      "status": "published",
+      "checkedAt": "",
+      "reviewAfter": ""
+    },
+    {
+      "path": "content/articles/article116.md",
       "status": "published",
       "checkedAt": "",
       "reviewAfter": ""
@@ -6594,6 +6624,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://app.www.gov.cn/govdata/gov/202505/09/528636/article.html",
+      "files": [
+        "content/articles/article114.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://app.www.gov.cn/govdata/gov/202507/15/532869/article.html",
       "files": [
         "content/articles/article13.md",
@@ -6948,6 +6986,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://chinajob.mohrss.gov.cn/c/2026-12-09/659576.shtml",
+      "files": [
+        "content/articles/article114.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://chinajob.mohrss.gov.cn/h5/c/2021-07-16/315319.shtml",
       "files": [
         "content/policies/electronic-labor-contract.md"
@@ -7148,6 +7194,14 @@
       ],
       "discovery": false,
       "authority": "official-domain"
+    },
+    {
+      "url": "https://finance.people.com.cn/n1/2026/1209/c1004-40847968.html",
+      "files": [
+        "content/articles/article114.md"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
     },
     {
       "url": "https://flk.npc.gov.cn/search",
@@ -7514,6 +7568,14 @@
       "url": "https://hrss.suzhou.gov.cn/jsszhrss/12333rdzx/202602/c357590faf69475bbdf8c07f0e012076.shtml",
       "files": [
         "content/articles/article95.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://hrss.suzhou.gov.cn/jsszhrss/qxdt/202506/23e9ceb2fb384b7b817dbf71fc20dac2.shtml",
+      "files": [
+        "content/articles/article115.md"
       ],
       "discovery": false,
       "authority": "official-domain"
@@ -8177,6 +8239,14 @@
       "url": "https://rsj.lf.gov.cn/ecdomain/fileHandle.do?action=read&infoChecked=0&objectID=20260820101922548",
       "files": [
         "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://rsj.lf.gov.cn/ecdomain/fileHandle.do?action=read&infoChecked=null&objectID=20260820095652394",
+      "files": [
+        "content/articles/article116.md"
       ],
       "discovery": false,
       "authority": "official-domain"
@@ -9246,6 +9316,22 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://www.hbjjrb.com/system/2024/07/27/101356232.shtml",
+      "files": [
+        "content/articles/article116.md"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
+      "url": "https://www.hbxl.gov.cn/attach/0/9aeaa238297e44699790cf0fa24ece69.pdf",
+      "files": [
+        "content/articles/article116.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://www.he.12333.gov.cn/",
       "files": [
         "public/data/official-sites.json"
@@ -9282,6 +9368,14 @@
       "url": "https://www.hrtoolkit.cn/tools/mbti/",
       "files": [
         "public/assets/personality.js"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
+      "url": "https://www.hsrb.com.cn/detail/179678614221120.html",
+      "files": [
+        "content/articles/article116.md"
       ],
       "discovery": false,
       "authority": "manual-verification-required"
@@ -9871,6 +9965,7 @@
     {
       "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_e81d115419b4463ebb59ec46467fb136.html",
       "files": [
+        "content/articles/article115.md",
         "content/articles/article57.md",
         "content/articles/article61.md",
         "content/articles/article65.md",
@@ -10223,6 +10318,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://www.suzhou.gov.cn/szsrmzf/dstx/202504/005bfda6420141f0b627ed6f0340c87e.shtml",
+      "files": [
+        "content/articles/article115.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://www.sz.gov.cn/hdjlpt/detail?pid=3072960",
       "files": [
         "public/assets/app.js",
@@ -10441,6 +10544,14 @@
       "authority": "manual-verification-required"
     },
     {
+      "url": "https://www.xinhuanet.com/enterprise/20260203/e9f8431d16f24762be43db4ca92d17c9/c.html",
+      "files": [
+        "content/articles/article114.md"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
       "url": "https://www.xinjiang.gov.cn/xinjiang/bmdt/202610/e79bef2d646345fcb785fe3d26315b96.shtml",
       "files": [
         "content/articles/article6.md"
@@ -10640,6 +10751,14 @@
       "url": "https://ybj.suzhou.gov.cn/szybj/zgylbx/202509/abe0e40b1d8c478d9a5a753f5521c365.shtml",
       "files": [
         "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://ybj.suzhou.gov.cn/szybj/zgylbx/202612/9c2c7647498e40d68b10e34ce5ae0e09.shtml",
+      "files": [
+        "content/articles/article115.md"
       ],
       "discovery": false,
       "authority": "official-domain"
