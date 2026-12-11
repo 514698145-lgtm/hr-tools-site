@@ -106,6 +106,18 @@
       "sha256": "24eefa6361309e4e96ff876b4016b5648daef1abe0ebaabaa54fe70586a1fd64"
     },
     {
+      "path": "content/articles/article117.md",
+      "sha256": "e2c945ee8df0336e08fec1aaa7daa576ea969477933727e1569028c82be7b7f0"
+    },
+    {
+      "path": "content/articles/article118.md",
+      "sha256": "c3e20d15a1d542fc4f6627e896af2ab550c1a977b2ddd7f035d164ba9fcc9064"
+    },
+    {
+      "path": "content/articles/article119.md",
+      "sha256": "6bacde0a39112ac12d50f6d0b0c8b52b9df135bcc6953ca64752a85769d9bda7"
+    },
+    {
       "path": "content/articles/article12.md",
       "sha256": "b86d56376c3d0ce07658fde9126618d40fdd91b4212e96a04456b50a67e31324"
     },
@@ -1487,6 +1499,24 @@
     },
     {
       "path": "content/articles/article116.md",
+      "status": "published",
+      "checkedAt": "",
+      "reviewAfter": ""
+    },
+    {
+      "path": "content/articles/article117.md",
+      "status": "published",
+      "checkedAt": "",
+      "reviewAfter": ""
+    },
+    {
+      "path": "content/articles/article118.md",
+      "status": "published",
+      "checkedAt": "",
+      "reviewAfter": ""
+    },
+    {
+      "path": "content/articles/article119.md",
       "status": "published",
       "checkedAt": "",
       "reviewAfter": ""
@@ -7962,6 +7992,14 @@
       "authority": "manual-verification-required"
     },
     {
+      "url": "https://jy.cnyz.edu.cn/p/0/?StId=st_app_news_i_x639280164658125118",
+      "files": [
+        "content/articles/article118.md"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
       "url": "https://liaoning.chinatax.gov.cn/art/2026/10/23/art_316_177496.html",
       "files": [
         "content/articles/article26.md"
@@ -8046,6 +8084,14 @@
       "url": "https://news.bjd.com.cn/2026/12/03/12052495.shtml",
       "files": [
         "content/articles/article107.md"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
+      "url": "https://news.ifeng.com/c/8xrcgiZKbwv",
+      "files": [
+        "content/articles/article118.md"
       ],
       "discovery": false,
       "authority": "manual-verification-required"
@@ -8604,6 +8650,14 @@
       ],
       "discovery": false,
       "authority": "official-domain"
+    },
+    {
+      "url": "https://sc.people.com.cn/n2/2026/1210/c345167-41775701.html",
+      "files": [
+        "content/articles/article118.md"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
     },
     {
       "url": "https://scjgj.sh.gov.cn/292/20261109/2c984ad6a1202ab601a1be379124432d.html",
@@ -9252,6 +9306,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://www.ghx.gov.cn/ghx/zwgk/bmxzxx/bm/ghxswj/fdzdgknr/zhzw/art/2026/art_fcdeb7b7178546aa95f478c6453fbcd5.html",
+      "files": [
+        "content/articles/article119.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://www.gjxfj.gov.cn/2007-12/29/c_139960598.htm",
       "files": [
         "content/articles/article14.md"
@@ -9470,6 +9532,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://www.jingchuan.gov.cn/bmxzxxgk/bmxxgk/rsj/fdzdgknr/shbx/shbxjfjs/art/2026/art_02131cbf65b34598a2b96ffa566997e0.html",
+      "files": [
+        "content/articles/article119.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://www.jingyuan.gov.cn/zfxxgk/bmhxzxxgk/xzxxgk/wlz/fdzdgknr/shfl/art/2026/art_9cbe10724c1a46808b16f209ba1bf082.html",
       "files": [
         "content/articles/article10.md"
@@ -9524,6 +9594,14 @@
       ],
       "discovery": false,
       "authority": "manual-verification-required"
+    },
+    {
+      "url": "https://www.lingtai.gov.cn/fzlm/syxwlb/art/2026/art_22e2a23fb4326e595b4470a2ca7fec58.html",
+      "files": [
+        "content/articles/article119.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
     },
     {
       "url": "https://www.linxia.gov.cn/lxz/ywdt/bmdt/art/2026/art_43b1a4a2a0a3423da18bfb0e0936cd80.html",
@@ -10552,6 +10630,14 @@
       "authority": "manual-verification-required"
     },
     {
+      "url": "https://www.xinhuanet.com/politics/20261010/6fe8792188c144f0ab661a10156d7eae/c.html",
+      "files": [
+        "content/articles/article118.md"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
       "url": "https://www.xinjiang.gov.cn/xinjiang/bmdt/202610/e79bef2d646345fcb785fe3d26315b96.shtml",
       "files": [
         "content/articles/article6.md"
@@ -10560,9 +10646,26 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://www.xiongan.gov.cn/2023-01/08/c_1211715847.htm",
+      "files": [
+        "content/articles/article117.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://www.xiongan.gov.cn/20260702/bac48781681f445b91c63480d0c75079/c.html",
       "files": [
+        "content/articles/article117.md",
         "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://www.xiongan.gov.cn/20261210/957a802b4d0d463885e876c18b0f7f6e/c.html",
+      "files": [
+        "content/articles/article117.md"
       ],
       "discovery": false,
       "authority": "official-domain"
@@ -10804,6 +10907,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://zfgjj.fuzhou.gov.cn/zwgk/gzdt/hydt/202609/t20260920_5373861.htm",
+      "files": [
+        "content/articles/article117.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://zfgjj.fuzhou.gov.cn/zwgk/gzdt/zyxw/202606/t20260623_5336913.htm",
       "files": [
         "content/articles/article27.md"
@@ -10937,6 +11048,22 @@
         "public/data/official-sites.json"
       ],
       "discovery": true,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://zwfw.gansu.gov.cn/wuwei/sbqd/gg/art/2026/art_ab9349c1828541babded481dd1d0f2ff.html",
+      "files": [
+        "content/articles/article119.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://zwfw.gansu.gov.cn/zhuoni/zxgg/art/2026/art_aeb5c182550742a89010ff23bfb15696.html",
+      "files": [
+        "content/articles/article119.md"
+      ],
+      "discovery": false,
       "authority": "official-domain"
     }
   ],
