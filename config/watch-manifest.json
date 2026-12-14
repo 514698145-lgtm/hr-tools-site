@@ -122,6 +122,10 @@
       "sha256": "b86d56376c3d0ce07658fde9126618d40fdd91b4212e96a04456b50a67e31324"
     },
     {
+      "path": "content/articles/article120.md",
+      "sha256": "3b1a27372ac02aeabea541437101f0cfe7d40ddeacccd154148683acc94c2556"
+    },
+    {
       "path": "content/articles/article13.md",
       "sha256": "0f89645a872106d9da912476a5c5e89b875febd0a58f7ecfd05e3f70347f6baa"
     },
@@ -1523,6 +1527,12 @@
     },
     {
       "path": "content/articles/article12.md",
+      "status": "published",
+      "checkedAt": "",
+      "reviewAfter": ""
+    },
+    {
+      "path": "content/articles/article120.md",
       "status": "published",
       "checkedAt": "",
       "reviewAfter": ""
@@ -7909,6 +7919,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://job.chinatelecom.com.cn/wt/jsp/web/templets/userPrivacy.html",
+      "files": [
+        "content/articles/article120.md"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
       "url": "https://job.mohrss.gov.cn/",
       "files": [
         "public/data/official-sites.json"
@@ -8047,6 +8065,22 @@
       ],
       "discovery": false,
       "authority": "manual-verification-required"
+    },
+    {
+      "url": "https://m.sfccn.com/2026/12-13/1OMDE0MDVfMjMzNjg1OA.html",
+      "files": [
+        "content/articles/article120.md"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
+      "url": "https://mmrs.maoming.gov.cn/xwzx/xxdt/content/post_1674673.html",
+      "files": [
+        "content/articles/article120.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
     },
     {
       "url": "https://mp.weixin.qq.com/s/XhWDK5riT3HTg0ChBR0_4w",
@@ -10057,6 +10091,7 @@
     {
       "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
       "files": [
+        "content/articles/article120.md",
         "content/articles/article70.md"
       ],
       "discovery": false,
