@@ -4,6 +4,7 @@ slug: article121
 description: 结合人社部12月14日答疑，说明HR怎样区分签署原件与扫描件，核验双方电子签名、可信时间戳和合同附件，并处理批量签约中的异常。
 status: published
 publishedAt: '2026-12-15T09:04:49+08:00'
+updatedAt: '2026-12-15T09:13:14+08:00'
 author: HR 工作站
 category: HR实务
 tags:
@@ -11,9 +12,9 @@ tags:
 - 劳动关系
 - 入职管理
 - 电子签名
-cover: /media/editorial/article10/archive-files.jpg
-coverAlt: 办公室里堆叠的纸质文件和文件夹
-shareImage: /media/editorial/article10/archive-files.jpg
+cover: /media/editorial/article121/pexels-7054505.jpg
+coverAlt: 一只手握着蓝色圆珠笔准备在纸质文件上签字
+shareImage: /media/editorial/article121/pexels-7054505.jpg
 relatedTools: []
 sources:
 - https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261214_4989972.html
@@ -33,9 +34,9 @@ seoDescription: 人社部12月14日回应电子劳动合同的法律效力。梳
 
 《电子签名法》第四条规定，能够呈现所载内容并可随时调取的数据电文，可满足书面形式要求。第十三、十四条对可靠电子签名和其效力作了规定。对应到经办环节，一方面要能确认签名由相应签署人控制，另一方面要能发现签名或签过的文件被改动。HR可以用平台提供的验签或证据提取功能，按原件查看验证结果。文件表面有章图、手写字样或“签约成功”的截图时，仍要回到原件和签约记录核对。已线下签字盖章后扫描的文件，可关联原纸质件的位置。
 
-![办公室里堆叠的纸质文件和文件夹](/media/editorial/article10/archive-files.jpg)
+![一只手握着蓝色圆珠笔准备在纸质文件上签字](/media/editorial/article121/pexels-7054505.jpg)
 
-*纸质档案场景示意。摄影 Wesley Tingey，Unsplash。*
+*纸质签署场景示意。摄影 Kindel Media，Pexels。*
 
 ## 双方都显示“已签”，还要核对什么？
 
