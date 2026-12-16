@@ -130,6 +130,10 @@
       "sha256": "891d2b188908599c0c74c128c22d81d9f7c23af90713446c24c4f86da3309e7f"
     },
     {
+      "path": "content/articles/article122.md",
+      "sha256": "2d070d4e91bcd9a2b75d1263ccf7f9abf5fd29c8183a89d07b369a3b690bb5b0"
+    },
+    {
       "path": "content/articles/article13.md",
       "sha256": "0f89645a872106d9da912476a5c5e89b875febd0a58f7ecfd05e3f70347f6baa"
     },
@@ -1543,6 +1547,12 @@
     },
     {
       "path": "content/articles/article121.md",
+      "status": "published",
+      "checkedAt": "",
+      "reviewAfter": ""
+    },
+    {
+      "path": "content/articles/article122.md",
       "status": "published",
       "checkedAt": "",
       "reviewAfter": ""
@@ -6632,6 +6642,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://app.www.gov.cn/govdata/gov/202201/06/480434/article.html",
+      "files": [
+        "content/articles/article122.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://app.www.gov.cn/govdata/gov/202202/09/481703/article.html",
       "files": [
         "content/articles/article43.md"
@@ -7040,6 +7058,14 @@
       "url": "https://chinajob.mohrss.gov.cn/c/2026-12-09/659576.shtml",
       "files": [
         "content/articles/article114.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://chinajob.mohrss.gov.cn/c/2026-12-15/663009.shtml",
+      "files": [
+        "content/articles/article122.md"
       ],
       "discovery": false,
       "authority": "official-domain"
@@ -7906,6 +7932,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://jkq.changzhou.gov.cn/html/jkq/2026/NAEFPAID_1215/40970.html",
+      "files": [
+        "content/articles/article122.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://jnhrss.jinan.gov.cn/col/col127921/art/2026/art_d882017398494a328190fa24d46a6958.html",
       "files": [
         "content/articles/article85.md"
@@ -8169,6 +8203,22 @@
       "url": "https://o.keniu.com/t/1001126.html",
       "files": [
         "public/data/hr-template-manifest.json"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
+      "url": "https://osta.mohrss.gov.cn/banshizhinan/",
+      "files": [
+        "content/articles/article122.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://pjjg.osta.org.cn/",
+      "files": [
+        "content/articles/article122.md"
       ],
       "discovery": false,
       "authority": "manual-verification-required"
@@ -9804,6 +9854,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/zcfg/gfxwj/rcrs/202612/t20261214_603280.html",
+      "files": [
+        "content/articles/article122.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/zcfg/xgfzjd/202611/t20261119_599907.html",
       "files": [
         "content/articles/article83.md"
@@ -10122,6 +10180,14 @@
       "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2024/art_de42ae92b756440c979a519b80d76b0a.html",
       "files": [
         "content/articles/article65.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2026/art_cb81fc42de3740ebafdcaad75af4b31f.html",
+      "files": [
+        "content/articles/article122.md"
       ],
       "discovery": false,
       "authority": "official-domain"
@@ -10786,6 +10852,14 @@
       "url": "https://www.zuoli.com/civilization_detail.aspx?id=2212&k1=&k2=17",
       "files": [
         "content/articles/article21.md"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
+      "url": "https://www1.xinhuanet.com/politics/20261214/3921e4e684634757b57b65c4d57e8998/c.html",
+      "files": [
+        "content/articles/article122.md"
       ],
       "discovery": false,
       "authority": "manual-verification-required"
