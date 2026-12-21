@@ -134,6 +134,10 @@
       "sha256": "2d070d4e91bcd9a2b75d1263ccf7f9abf5fd29c8183a89d07b369a3b690bb5b0"
     },
     {
+      "path": "content/articles/article123.md",
+      "sha256": "6f0f17857bba9b93591a24a1672fd8427b37cc63a526940f006e34542e05b48d"
+    },
+    {
       "path": "content/articles/article13.md",
       "sha256": "0f89645a872106d9da912476a5c5e89b875febd0a58f7ecfd05e3f70347f6baa"
     },
@@ -1553,6 +1557,12 @@
     },
     {
       "path": "content/articles/article122.md",
+      "status": "published",
+      "checkedAt": "",
+      "reviewAfter": ""
+    },
+    {
+      "path": "content/articles/article123.md",
       "status": "published",
       "checkedAt": "",
       "reviewAfter": ""
@@ -7223,6 +7233,14 @@
       "authority": "manual-verification-required"
     },
     {
+      "url": "https://epaper.tianjinwe.com/tjrb/h5/html5/2026-07/31/content_143090_3690704.htm",
+      "files": [
+        "content/articles/article123.md"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
       "url": "https://fgk.chinatax.gov.cn/",
       "files": [
         "public/data/official-sites.json"
@@ -8058,6 +8076,14 @@
       "url": "https://jy.cnyz.edu.cn/p/0/?StId=st_app_news_i_x639280164658125118",
       "files": [
         "content/articles/article118.md"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
+      "url": "https://k.sina.com.cn/article_5953740931_162dee083067047vcf.html",
+      "files": [
+        "content/articles/article123.md"
       ],
       "discovery": false,
       "authority": "manual-verification-required"
@@ -8922,6 +8948,22 @@
       "url": "https://szgjj.hebei.gov.cn/2023-07/10/content_9035069.htm",
       "files": [
         "content/articles/article96.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://tianjin.chinatax.gov.cn/11200000000/0100/010003/20261216165015102.shtml",
+      "files": [
+        "content/articles/article123.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://tianjin.chinatax.gov.cn/11200000000/0200/020001/20250609094118255.shtml",
+      "files": [
+        "content/articles/article123.md"
       ],
       "discovery": false,
       "authority": "official-domain"
