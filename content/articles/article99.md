@@ -4,6 +4,7 @@ slug: article99
 description: 惠州2026年12月启动职工长期护理保险征缴，2027年1月起实施保障。说明长护险单位与个人费率、医保单位费率拆分及申报恢复后的对账步骤。
 status: published
 publishedAt: '2026-12-03T09:39:41+08:00'
+updatedAt: '2026-12-19T20:48:00+08:00'
 author: HR 工作站
 category: 相关政策
 tags:
@@ -17,7 +18,7 @@ shareImage: /media/editorial/article12/digital-workspace.jpg
 relatedTools: []
 sources:
 - https://www.huizhou.gov.cn/zfxxgkml/hzsylbzj/bmwj/bmwj/content/post_5892398.html
-- https://m.itouchtv.cn/article/8cf8eb7f895afb5fd9204a4ae3bdd134
+- https://guangdong.chinatax.gov.cn/gdsw/hzsw_gkwj/2026-12/02/content_15025e1892324408a86c36309bcd0352.shtml
 - https://guangdong.chinatax.gov.cn/gdsw/hzsw_tzgg/2026-11/30/content_b103276aedbe492990538b5a7268ddb1.shtml
 - https://www.nhsa.gov.cn/art/2026/11/13/art_14_23377.html
 seoTitle: 惠州12月开征职工长护险，HR怎样核对医保费率和工资扣款？
@@ -75,6 +76,6 @@ seoDescription: 惠州2026年12月启动职工长期护理保险征缴，2027年
 ## 资料来源
 
 - 《惠州市长期护理保险实施办法》（惠医保规〔2026〕3号）。
-- 惠州医保发布的《2026年12月惠州市医疗（生育）保险、长期护理保险费率费基执行标准》（惠东融媒转载）。
+- 惠州市医疗保障局、惠州市税务局《2026年12月惠州市医疗（生育）保险、长期护理保险费率费基执行标准》。
 - 国家税务总局惠州市税务局关于暂停办理职工社会保险费业务的通告（2026年第3号）。
 - 国家医保局2026年11月13日公开刊载的长期护理保险居家服务实践。

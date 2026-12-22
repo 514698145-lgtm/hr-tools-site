@@ -487,11 +487,11 @@
     },
     {
       "path": "content/articles/article91.md",
-      "sha256": "917139c6111b49d921b62e5e6981d456ccbc68e8b840b3576a1e2f4918e2073a"
+      "sha256": "456ac327bebbf9c7442289e7582fe44f2c1e40f4fd58c614391453619f6067c5"
     },
     {
       "path": "content/articles/article92.md",
-      "sha256": "2fa9de07c7422106eabf35860d01b7b2f9dcdd2381e2d763689337c6147c8735"
+      "sha256": "64064b9bdeaf108ee1633cbb4ebf6f6f768badb4e88dcdafc20cd87a01994cce"
     },
     {
       "path": "content/articles/article93.md",
@@ -519,7 +519,7 @@
     },
     {
       "path": "content/articles/article99.md",
-      "sha256": "b08824905d3e590bafefe6e6986120c79e2893c77559dc86c817737dcdd01e13"
+      "sha256": "803ca5c53d784c6a136b979624be7925dcc2bbcff92d40a40140ca8b4a205799"
     },
     {
       "path": "content/articles/editor-example.md",
@@ -527,23 +527,23 @@
     },
     {
       "path": "content/cities/beijing.md",
-      "sha256": "86f6223649b9fa740de9849a6725d9fe739666f5caa5f3482b452e0cd3a75259"
+      "sha256": "a7a5b8c63fe911f5db5c80ae45eea1af515f87dc2d0480892ae8d40e13693806"
     },
     {
       "path": "content/cities/lianyungang.md",
-      "sha256": "8156f0fa1c5d10f20d88acbc8398916824eb1bbdb7708a96bbeb8876cabf2d3c"
+      "sha256": "3845fda6d411c4316b01ef2e383286e8f560d1c47324158e1bb7733057902fa9"
     },
     {
       "path": "content/cities/nanjing.md",
-      "sha256": "99f6a5f8895ddcbf97edd50035517160ae671df13bfb1565214ee1371ac484e5"
+      "sha256": "c923cec1668ec86953cf96c6ff57dd09747e4a11f67ec77f1460cc0acaea8c82"
     },
     {
       "path": "content/cities/shanghai.md",
-      "sha256": "c7bbfee59e576a406522932045ad4570047a4d9f60798b0defb87c8ba1a798cc"
+      "sha256": "3f883f7ec835d43b5c05532394064be9885537c25175decf44fc743caa36dcbe"
     },
     {
       "path": "content/cities/wuxi.md",
-      "sha256": "84c5d5bed069d5597eb0f62f6e728d743339009ff05b9b4ba3f21383e9e28fa3"
+      "sha256": "c116a2df7744ef77680c102ac477c3e8d3ebb56fc526d2b0a3ab7f7ab085be54"
     },
     {
       "path": "content/editorial.md",
@@ -559,7 +559,7 @@
     },
     {
       "path": "content/guide.md",
-      "sha256": "eda5af173815016cd41b76afc59997207cdf241c5c461147db55886d2afd2827"
+      "sha256": "dfe06d62d3bd79acac8f850592047e8745e9c8691abc159d6f5133460fb75e27"
     },
     {
       "path": "content/policies/annual-bonus-tax.md",
@@ -591,7 +591,7 @@
     },
     {
       "path": "content/policies/employee-onboarding-one-stop.md",
-      "sha256": "398bb6f245837924567e7f2c355df76087644763051529055e3e8e002388edc8"
+      "sha256": "dd89c7d0f465205bae090280c5288dfbd3e40552d94b9d7734f05eb7d27bd099"
     },
     {
       "path": "content/policies/housing-rent-deduction.md",
@@ -599,7 +599,7 @@
     },
     {
       "path": "content/policies/jiangsu-social-base-2026.md",
-      "sha256": "d5678e84ffec929593339ac35bb1a3580617f617bf4b228a1312904dd4dddccb"
+      "sha256": "df13bb1a376d1f61faf6d1d9997f8b85ba4bd748c062081eabc7f2230d11b95d"
     },
     {
       "path": "content/policies/labor-dispatch-limit.md",
@@ -615,7 +615,7 @@
     },
     {
       "path": "content/policies/mortgage-interest-deduction.md",
-      "sha256": "deb7925f39ac52b16e85631ed18a06dfa8a37f73ee360839f4c44179b9ca74fe"
+      "sha256": "017b702c30ffdd290a0812e3d25312bbe1930b467eeba1f4bf3bb7b89bfefa26"
     },
     {
       "path": "content/policies/pension-transfer.md",
@@ -655,7 +655,7 @@
     },
     {
       "path": "content/policies/wuxi-apprenticeship.md",
-      "sha256": "782a9f27a9364c764f92a1998e7f169b9c4e9747725a7804d21a16df5dc68f7f"
+      "sha256": "125c2a4a8194c296ad2ac897e4fb926d81af89a50341a5f8e314b72e441eddf6"
     },
     {
       "path": "content/policies/zhejiang-maternity-allowance.md",
@@ -723,11 +723,11 @@
     },
     {
       "path": "content/topics/social-fund.md",
-      "sha256": "48888b5616ef1b174d740519c123ad274a50d1d60e77502e67f61472877bc26c"
+      "sha256": "a50835b20aa75b57c20c6cc1a86c71246a2f41941a64feed27eac347eab662fe"
     },
     {
       "path": "public/assets/app.js",
-      "sha256": "a48037888d40be319cb44ef91b59e9b47fae6f0bc25ced63be97491982e91051"
+      "sha256": "c43d1580680c36a6471e6d1c094aef7a7d9c994f9acab7e3a317fb9478a287a4"
     },
     {
       "path": "public/assets/article-list.js",
@@ -747,7 +747,7 @@
     },
     {
       "path": "public/assets/city-policies.js",
-      "sha256": "16743c8d90b7a81a918ce196ecde5e4c4b6ffafcd4a406f268aa33d8f2d27a07"
+      "sha256": "0eacf5e2f2d7ada540128a2d0c2ad6dd8d9d084494d7bdf0b7b214384da712df"
     },
     {
       "path": "public/assets/contact-widget.css",
@@ -1175,7 +1175,7 @@
     },
     {
       "path": "public/downloads/import-templates/five-insurances-housing-fund.xlsx",
-      "sha256": "be0520939c912c913f483ba414012c60bb5d804a79b7f943ce110c049aad08d4"
+      "sha256": "a1458c6390eb873da8637fd8f2fa5923ef412040907720365a9b08dca83c2c79"
     },
     {
       "path": "public/downloads/import-templates/hr-metrics.xlsx",
@@ -1223,7 +1223,7 @@
     },
     {
       "path": "scripts/build_discovery.py",
-      "sha256": "79b6215db3f7f0e57fc944d2ac37ad09c1226b20650b653240fbec95d3e6d172"
+      "sha256": "1c9408d32da9766b9093dadf67b887f2451306183248f3a3b9cddd149c40e23d"
     },
     {
       "path": "scripts/build_editorial_art.py",
@@ -2252,7 +2252,7 @@
     {
       "path": "content/policies/employee-onboarding-one-stop.md",
       "status": "published",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-12-22",
       "reviewAfter": "2027-01-04"
     },
     {
@@ -2265,7 +2265,7 @@
       "path": "content/policies/jiangsu-social-base-2026.md",
       "status": "published",
       "checkedAt": "2026-10-16",
-      "reviewAfter": "2026-11-02"
+      "reviewAfter": "2027-01-04"
     },
     {
       "path": "content/policies/labor-dispatch-limit.md",
@@ -2288,8 +2288,8 @@
     {
       "path": "content/policies/mortgage-interest-deduction.md",
       "status": "published",
-      "checkedAt": "2026-10-25",
-      "reviewAfter": "2026-11-01"
+      "checkedAt": "2026-12-22",
+      "reviewAfter": "2027-01-04"
     },
     {
       "path": "content/policies/pension-transfer.md",
@@ -2348,8 +2348,8 @@
     {
       "path": "content/policies/wuxi-apprenticeship.md",
       "status": "published",
-      "checkedAt": "2026-10-25",
-      "reviewAfter": "2026-11-01"
+      "checkedAt": "2026-12-22",
+      "reviewAfter": "2027-01-04"
     },
     {
       "path": "content/policies/zhejiang-maternity-allowance.md",
@@ -2798,6 +2798,44 @@
         "url": "https://ybj.suzhou.gov.cn/szybj/zgylbx/202509/abe0e40b1d8c478d9a5a753f5521c365.shtml"
       },
       "from": "2026-07",
+      "to": "2026-12",
+      "status": "已核验",
+      "plan": "other"
+    },
+    {
+      "city": "苏州",
+      "values": {
+        "medicalP": 2,
+        "medicalC": 7,
+        "birthC": 0.8,
+        "medicalExtraC": 0,
+        "fixedP": 5,
+        "fixedC": 0
+      },
+      "source": {
+        "label": "苏州医保：2026年12月职工参保登记，园区以外缴费表",
+        "url": "https://ybj.suzhou.gov.cn/szybj/zgylbx/202612/9c2c7647498e40d68b10e34ce5ae0e09.shtml"
+      },
+      "from": "2026-12",
+      "to": "2026-12",
+      "status": "已核验",
+      "plan": "wj"
+    },
+    {
+      "city": "苏州",
+      "values": {
+        "medicalP": 2,
+        "medicalC": 7,
+        "birthC": 0.8,
+        "medicalExtraC": 0,
+        "fixedP": 5,
+        "fixedC": 0
+      },
+      "source": {
+        "label": "苏州医保：2026年12月职工参保登记，园区以外缴费表",
+        "url": "https://ybj.suzhou.gov.cn/szybj/zgylbx/202612/9c2c7647498e40d68b10e34ce5ae0e09.shtml"
+      },
+      "from": "2026-12",
       "to": "2026-12",
       "status": "已核验",
       "plan": "other"
@@ -4454,6 +4492,22 @@
     {
       "city": "广州",
       "values": {
+        "pensionMin": 5521,
+        "pensionMax": 27603,
+        "pensionP": 8,
+        "pensionC": 16
+      },
+      "source": {
+        "label": "广州12345：2026社保年度企业职工养老缴费基数及比例",
+        "url": "https://wx12345.gzonline.gov.cn/km/showMsg?id=BEAFDBCFD"
+      },
+      "from": "2027-01",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "广州",
+      "values": {
         "pensionC": 16
       },
       "source": {
@@ -4508,17 +4562,35 @@
     {
       "city": "广州",
       "values": {
+        "medicalMin": 6234,
+        "medicalMax": 31170,
         "medicalP": 2,
         "medicalC": 6,
         "birthC": 0.85,
         "medicalExtraC": 0
       },
       "source": {
-        "label": "广州医保2023—2026阶段性费率：单位6%、个人2%、生育0.85%",
-        "url": "https://www.gz.gov.cn/gfxwj/sbmgfxwj/gzsylbzj/content/post_8689834.html"
+        "label": "广州12345：2026年度职工医保和生育缴费基数及比例",
+        "url": "https://wx12345.gzonline.gov.cn/km/showMsg?id=BEAFDBCFD"
       },
-      "from": "2026-07",
+      "from": "2026-01",
       "to": "2026-12",
+      "status": "已核验"
+    },
+    {
+      "city": "广州",
+      "values": {
+        "medicalP": 2,
+        "medicalC": 6,
+        "birthC": 0.85,
+        "medicalExtraC": 0
+      },
+      "source": {
+        "label": "穗医保规字〔2026〕4号：2027年职工医保和生育筹资标准",
+        "url": "https://www.gz.gov.cn/gfxwj/sbmgfxwj/gzsylbzj/content/post_11029016.html"
+      },
+      "from": "2027-01",
+      "to": "2027-12",
       "status": "已核验"
     },
     {
@@ -4638,11 +4710,26 @@
         "medicalExtraC": 0
       },
       "source": {
-        "label": "深圳医保2026缴费通知：默认一档",
+        "label": "深圳医保：2026年度职工医保及生育缴费基数",
         "url": "https://hsa.sz.gov.cn/xwzx/tzgg/content/post_12567884.html"
       },
       "from": "2026-01",
       "to": "2026-12",
+      "status": "已核验"
+    },
+    {
+      "city": "深圳",
+      "values": {
+        "medicalMin": 7188,
+        "medicalMax": 35940,
+        "medicalExtraC": 0
+      },
+      "source": {
+        "label": "深圳医保：2027年度职工医保及生育缴费基数",
+        "url": "https://hsa.sz.gov.cn/gkmlpt/content/13/13090/post_13090564.html"
+      },
+      "from": "2027-01",
+      "to": "2027-12",
       "status": "已核验"
     },
     {
@@ -4651,27 +4738,12 @@
         "birthC": 0.5
       },
       "source": {
-        "label": "深圳医疗保障办法：生育按医保基数0.5%",
+        "label": "深圳医疗保障办法：职工医保一档、二档及生育费率",
         "url": "https://hsa.sz.gov.cn/ztzl/szsylbzbf/content/post_10875761.html"
       },
-      "from": "2026-07",
-      "to": "2026-12",
-      "status": "已核验"
-    },
-    {
-      "city": "深圳",
-      "values": {
-        "medicalP": 2,
-        "medicalC": 6
-      },
-      "source": {
-        "label": "深圳2026职工医保一档费率",
-        "url": "https://hsa.sz.gov.cn/xwzx/tzgg/content/post_12567884.html"
-      },
       "from": "2026-01",
-      "to": "2026-12",
-      "status": "已核验",
-      "plan": "sz1"
+      "to": "2027-12",
+      "status": "已核验"
     },
     {
       "city": "深圳",
@@ -4689,15 +4761,30 @@
     {
       "city": "深圳",
       "values": {
+        "medicalP": 2,
+        "medicalC": 6
+      },
+      "source": {
+        "label": "深圳医疗保障办法：职工医保一档、二档及生育费率",
+        "url": "https://hsa.sz.gov.cn/ztzl/szsylbzbf/content/post_10875761.html"
+      },
+      "from": "2026-01",
+      "to": "2027-12",
+      "status": "已核验",
+      "plan": "sz1"
+    },
+    {
+      "city": "深圳",
+      "values": {
         "medicalP": 0.5,
         "medicalC": 1.5
       },
       "source": {
-        "label": "深圳医保局：职工医保二档费率",
-        "url": "https://hsa.sz.gov.cn/fzlm/znts/zcwd/ylbz/content/post_11092741.html"
+        "label": "深圳医疗保障办法：职工医保一档、二档及生育费率",
+        "url": "https://hsa.sz.gov.cn/ztzl/szsylbzbf/content/post_10875761.html"
       },
       "from": "2026-01",
-      "to": "2026-12",
+      "to": "2027-12",
       "status": "已核验",
       "plan": "sz2"
     },
@@ -4819,6 +4906,22 @@
       },
       "from": "2026-07",
       "to": "2026-12",
+      "status": "已核验"
+    },
+    {
+      "city": "佛山",
+      "values": {
+        "pensionMin": 5521,
+        "pensionMax": 27603,
+        "pensionP": 8,
+        "pensionC": 16
+      },
+      "source": {
+        "label": "广东税务：粤人社发〔2026〕24号，企业养老分期调整",
+        "url": "https://guangdong.chinatax.gov.cn/gdsw/ssfggds/2026-10/08/content_b40dcb7bf605411fbb12e0f81281dc6b.shtml"
+      },
+      "from": "2027-01",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -5097,8 +5200,8 @@
         "medicalExtraC": 0
       },
       "source": {
-        "label": "惠州医保：2026年12月医保、生育及长护险执行表（惠东融媒转载）",
-        "url": "https://m.itouchtv.cn/article/8cf8eb7f895afb5fd9204a4ae3bdd134"
+        "label": "惠州医保、税务：2026年12月医保、生育及长护险执行表",
+        "url": "https://guangdong.chinatax.gov.cn/gdsw/hzsw_gkwj/2026-12/02/content_15025e1892324408a86c36309bcd0352.shtml"
       },
       "from": "2026-12",
       "to": "2026-12",
@@ -5110,8 +5213,8 @@
         "medicalP": 2
       },
       "source": {
-        "label": "惠州医保：2026年12月医保、生育及长护险执行表（惠东融媒转载）",
-        "url": "https://m.itouchtv.cn/article/8cf8eb7f895afb5fd9204a4ae3bdd134"
+        "label": "惠州医保、税务：2026年12月医保、生育及长护险执行表",
+        "url": "https://guangdong.chinatax.gov.cn/gdsw/hzsw_gkwj/2026-12/02/content_15025e1892324408a86c36309bcd0352.shtml"
       },
       "from": "2026-12",
       "to": "2026-12",
@@ -5124,8 +5227,8 @@
         "medicalP": 0
       },
       "source": {
-        "label": "惠州医保：2026年12月医保、生育及长护险执行表（惠东融媒转载）",
-        "url": "https://m.itouchtv.cn/article/8cf8eb7f895afb5fd9204a4ae3bdd134"
+        "label": "惠州医保、税务：2026年12月医保、生育及长护险执行表",
+        "url": "https://guangdong.chinatax.gov.cn/gdsw/hzsw_gkwj/2026-12/02/content_15025e1892324408a86c36309bcd0352.shtml"
       },
       "from": "2026-12",
       "to": "2026-12",
@@ -5214,8 +5317,8 @@
       "city": "惠州",
       "values": {},
       "source": {
-        "label": "惠州医保：2026年12月医保、生育及长护险执行表（惠东融媒转载）",
-        "url": "https://m.itouchtv.cn/article/8cf8eb7f895afb5fd9204a4ae3bdd134"
+        "label": "惠州医保、税务：2026年12月医保、生育及长护险执行表",
+        "url": "https://guangdong.chinatax.gov.cn/gdsw/hzsw_gkwj/2026-12/02/content_15025e1892324408a86c36309bcd0352.shtml"
       },
       "from": "2026-12",
       "to": "2026-12",
@@ -5523,7 +5626,7 @@
         "url": "https://hsa.zs.gov.cn/attachment/0/558/558340/2583314.pdf"
       },
       "from": "2026-01",
-      "to": "2026-12",
+      "to": "2026-11",
       "status": "已核验"
     },
     {
@@ -5537,7 +5640,7 @@
         "url": "https://hsa.zs.gov.cn/attachment/0/558/558340/2583314.pdf"
       },
       "from": "2026-01",
-      "to": "2026-12",
+      "to": "2026-11",
       "status": "已核验",
       "plan": "zsAccount"
     },
@@ -5552,7 +5655,81 @@
         "url": "https://hsa.zs.gov.cn/attachment/0/558/558340/2583314.pdf"
       },
       "from": "2026-01",
+      "to": "2026-11",
+      "status": "已核验",
+      "plan": "zsSingle"
+    },
+    {
+      "city": "中山",
+      "values": {
+        "medicalMin": 4252,
+        "medicalMax": 21258
+      },
+      "source": {
+        "label": "中山医保局：2026年12月及2027年职工医保、生育和长护险缴费表",
+        "url": "https://hsa.zs.gov.cn/zwgk/zcgw/qtwj/content/post_2660567.html"
+      },
+      "from": "2026-12",
       "to": "2026-12",
+      "status": "已核验"
+    },
+    {
+      "city": "中山",
+      "values": {
+        "medicalMin": 4692,
+        "medicalMax": 23460
+      },
+      "source": {
+        "label": "中山医保局：2026年12月及2027年职工医保、生育和长护险缴费表",
+        "url": "https://hsa.zs.gov.cn/zwgk/zcgw/qtwj/content/post_2660567.html"
+      },
+      "from": "2027-01",
+      "to": "2027-12",
+      "status": "已核验"
+    },
+    {
+      "city": "中山",
+      "values": {
+        "birthC": 0.8,
+        "medicalExtraC": 0,
+        "longTermCareP": 0.15,
+        "longTermCareC": 0.15
+      },
+      "source": {
+        "label": "中山医保局：2026年12月及2027年职工医保、生育和长护险缴费表",
+        "url": "https://hsa.zs.gov.cn/zwgk/zcgw/qtwj/content/post_2660567.html"
+      },
+      "from": "2026-12",
+      "to": "2027-12",
+      "status": "已核验"
+    },
+    {
+      "city": "中山",
+      "values": {
+        "medicalP": 2,
+        "medicalC": 4.85
+      },
+      "source": {
+        "label": "中山医保局：2026年12月及2027年职工医保、生育和长护险缴费表",
+        "url": "https://hsa.zs.gov.cn/zwgk/zcgw/qtwj/content/post_2660567.html"
+      },
+      "from": "2026-12",
+      "to": "2027-12",
+      "status": "已核验",
+      "plan": "zsAccount"
+    },
+    {
+      "city": "中山",
+      "values": {
+        "medicalP": 0.7,
+        "medicalC": 2.35
+      },
+      "source": {
+        "label": "中山医保局：2026年12月及2027年职工医保、生育和长护险缴费表",
+        "url": "https://hsa.zs.gov.cn/zwgk/zcgw/qtwj/content/post_2660567.html"
+      },
+      "from": "2026-12",
+      "to": "2027-12",
       "status": "已核验",
       "plan": "zsSingle"
     },
@@ -5596,6 +5773,18 @@
       "to": "2027-06",
       "status": "已核验",
       "note": "公积金：9月起新参加工作、新调入职工下限2300元；存量职工到2027年度再调整。请填写员工已核定基数。"
+    },
+    {
+      "city": "中山",
+      "values": {},
+      "source": {
+        "label": "中山医保局：2026年12月及2027年职工医保、生育和长护险缴费表",
+        "url": "https://hsa.zs.gov.cn/zwgk/zcgw/qtwj/content/post_2660567.html"
+      },
+      "from": "2026-12",
+      "to": "2027-12",
+      "status": "已核验",
+      "note": "2026年12月起，职工医保、生育保险、长护险分别核算。长护险与医保同基数，单位和个人各缴0.15%；系统已计入，请勿重复填报。"
     },
     {
       "city": "江门",
@@ -5894,6 +6083,34 @@
     {
       "city": "石家庄",
       "values": {
+        "medicalMin": 5955.25
+      },
+      "source": {
+        "label": "石家庄医保局：石医保字〔2026〕9号，职工医保和生育最低缴费基数",
+        "url": "https://www.sjz.gov.cn/zmhd/zfxxdetail.jsp?id=585474"
+      },
+      "from": "2026-07",
+      "to": "2026-12",
+      "status": "已核验"
+    },
+    {
+      "city": "石家庄",
+      "values": {
+        "medicalP": 2,
+        "medicalC": 6.5,
+        "birthC": 1
+      },
+      "source": {
+        "label": "石医保规〔2025〕1号：企业职工医保和生育费率",
+        "url": "https://www.gc.gov.cn/attachments/1/202501/08/%E3%80%8A%E7%9F%B3%E5%AE%B6%E5%BA%84%E5%B8%82%E7%94%9F%E8%82%B2%E4%BF%9D%E9%99%A9%E5%92%8C%E8%81%8C%E5%B7%A5%E5%9F%BA%E6%9C%AC%E5%8C%BB%E7%96%97%E4%BF%9D%E9%99%A9%E5%90%88%E5%B9%B6%E5%AE%9E%E6%96%BD%E7%BB%86%E5%88%99%E7%9A%84%E9%80%9A%E7%9F%A5%E3%80%8B%E7%9F%B3%E5%8C%BB%E4%BF%9D%E8%A7%84%E3%80%942025%E3%80%951%E5%8F%B720250108141747807.pdf"
+      },
+      "from": "2026-07",
+      "to": "2026-12",
+      "status": "已核验"
+    },
+    {
+      "city": "石家庄",
+      "values": {
         "fundMax": 27938
       },
       "source": {
@@ -5903,6 +6120,18 @@
       "from": "2026-07",
       "to": "2027-06",
       "status": "已核验"
+    },
+    {
+      "city": "石家庄",
+      "values": {},
+      "source": {
+        "label": "石家庄医保局：石医保字〔2026〕9号，职工医保和生育最低缴费基数",
+        "url": "https://www.sjz.gov.cn/zmhd/zfxxdetail.jsp?id=585474"
+      },
+      "from": "2026-07",
+      "to": "2026-12",
+      "status": "已核验",
+      "note": "2026年下半年职工医保及生育最低基数为5955.25元。请按实际申报填医保已核定基数；基本医保与生育已分别列出。"
     },
     {
       "city": "石家庄",
@@ -6335,6 +6564,18 @@
       "note": "公积金下限2380元；一般单位上限31267元，北京非首都功能疏解单位及个人上限按北京标准另核。未区分单位类型，不自动采用同一上限，请填已核定基数。"
     },
     {
+      "city": "雄安新区",
+      "values": {},
+      "source": {
+        "label": "雄安新区：长护险实施细则及征缴口径",
+        "url": "https://www.xiongan.gov.cn/20260930/e49d071db0dd4cac8d6cb6891d0070ad/c.html"
+      },
+      "from": "2026-10",
+      "to": "2027-12",
+      "status": "已核验",
+      "note": "职工长护险按医保基数计，个人0.15%从医保个人账户扣缴，单位0.15%通过调整基本医保费率征缴。请按当地缴费明细核对，避免在工资或单位成本中重复计入。"
+    },
+    {
       "city": "定州",
       "values": {
         "pensionMin": 4076,
@@ -6411,11 +6652,11 @@
         "injuryMax": 37731
       },
       "source": {
-        "label": "上海人社：2026年7月起社保基数",
-        "url": "https://rsj.sh.gov.cn/tdjjf_17554/20260824/t0035_1443297.html"
+        "label": "上海税务：2026社保年度缴费基数",
+        "url": "https://shanghai.chinatax.gov.cn/tax/zcfw/rdwd/202608/t481376.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -6425,11 +6666,11 @@
         "pensionC": 16
       },
       "source": {
-        "label": "上海发改委：养老费率",
+        "label": "上海发改委：企业职工养老费率",
         "url": "https://fgw.sh.gov.cn/ys-laogong-2.3.1.2/index.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -7517,6 +7758,15 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://guangdong.chinatax.gov.cn/gdsw/hzsw_gkwj/2026-12/02/content_15025e1892324408a86c36309bcd0352.shtml",
+      "files": [
+        "content/articles/article99.md",
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://guangdong.chinatax.gov.cn/gdsw/hzsw_tzgg/2026-11/30/content_b103276aedbe492990538b5a7268ddb1.shtml",
       "files": [
         "content/articles/article99.md"
@@ -7839,7 +8089,7 @@
       "authority": "official-domain"
     },
     {
-      "url": "https://hsa.sz.gov.cn/fzlm/znts/zcwd/ylbz/content/post_11092741.html",
+      "url": "https://hsa.sz.gov.cn/gkmlpt/content/13/13090/post_13090564.html",
       "files": [
         "public/assets/city-policies.js"
       ],
@@ -7864,6 +8114,14 @@
     },
     {
       "url": "https://hsa.zs.gov.cn/attachment/0/558/558340/2583314.pdf",
+      "files": [
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://hsa.zs.gov.cn/zwgk/zcgw/qtwj/content/post_2660567.html",
       "files": [
         "public/assets/city-policies.js"
       ],
@@ -7947,6 +8205,14 @@
       "url": "https://jiangsu.chinatax.gov.cn/art/2026/10/27/art_8267_1796327.html",
       "files": [
         "content/articles/article32.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://jiangsu.chinatax.gov.cn/art/2026/11/13/art_8353_1800701.html",
+      "files": [
+        "content/policies/jiangsu-social-base-2026.md"
       ],
       "discovery": false,
       "authority": "official-domain"
@@ -8142,15 +8408,6 @@
       "url": "https://m.ibaotu.com/sucai/19626736.html",
       "files": [
         "public/data/hr-template-manifest.json"
-      ],
-      "discovery": false,
-      "authority": "manual-verification-required"
-    },
-    {
-      "url": "https://m.itouchtv.cn/article/8cf8eb7f895afb5fd9204a4ae3bdd134",
-      "files": [
-        "content/articles/article99.md",
-        "public/assets/city-policies.js"
       ],
       "discovery": false,
       "authority": "manual-verification-required"
@@ -8519,8 +8776,7 @@
     {
       "url": "https://rsj.sh.gov.cn/tdjjf_17554/20260824/t0035_1443297.html",
       "files": [
-        "content/articles/article2.md",
-        "public/assets/city-policies.js"
+        "content/articles/article2.md"
       ],
       "discovery": false,
       "authority": "official-domain"
@@ -8856,6 +9112,22 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://shanghai.chinatax.gov.cn/tax/zcfw/rdwd/202602/t479564.html",
+      "files": [
+        "content/policies/mortgage-interest-deduction.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://shanghai.chinatax.gov.cn/tax/zcfw/rdwd/202608/t481376.html",
+      "files": [
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://shanghai.chinatax.gov.cn/zcfw/rdwd/202501/t474844.html",
       "files": [
         "config/tools.json",
@@ -8881,14 +9153,6 @@
       "authority": "official-domain"
     },
     {
-      "url": "https://shanghai.chinatax.gov.cn/zcfw/rdwd/202602/t479564.html",
-      "files": [
-        "content/policies/mortgage-interest-deduction.md"
-      ],
-      "discovery": false,
-      "authority": "official-domain"
-    },
-    {
       "url": "https://shanghai.chinatax.gov.cn/zcfw/rdwd/202603/t479656.html",
       "files": [
         "content/policies/housing-rent-deduction.md"
@@ -8897,9 +9161,25 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://shanghai.chinatax.gov.cn/zcfw/rdwd/202606/t480637.html",
+      "files": [
+        "content/cities/shanghai.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://shanghai.chinatax.gov.cn/zcfw/zcfgk/node92/202605/t480421.html",
       "files": [
         "content/policies/retirement-transition.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://shanghai.chinatax.gov.cn/zzzb/zcwj/202603/t479836.html",
+      "files": [
+        "content/cities/shanghai.md"
       ],
       "discovery": false,
       "authority": "official-domain"
@@ -9241,7 +9521,9 @@
         "content/articles/article75.md",
         "content/articles/article81.md",
         "content/articles/article90.md",
-        "content/guide.md"
+        "content/guide.md",
+        "content/policies/employee-onboarding-one-stop.md",
+        "content/topics/social-fund.md"
       ],
       "discovery": false,
       "authority": "official-domain"
@@ -9478,6 +9760,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://www.gc.gov.cn/attachments/1/202501/08/%E3%80%8A%E7%9F%B3%E5%AE%B6%E5%BA%84%E5%B8%82%E7%94%9F%E8%82%B2%E4%BF%9D%E9%99%A9%E5%92%8C%E8%81%8C%E5%B7%A5%E5%9F%BA%E6%9C%AC%E5%8C%BB%E7%96%97%E4%BF%9D%E9%99%A9%E5%90%88%E5%B9%B6%E5%AE%9E%E6%96%BD%E7%BB%86%E5%88%99%E7%9A%84%E9%80%9A%E7%9F%A5%E3%80%8B%E7%9F%B3%E5%8C%BB%E4%BF%9D%E8%A7%84%E3%80%942025%E3%80%951%E5%8F%B720250108141747807.pdf",
+      "files": [
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://www.gdzwfw.gov.cn/portal/v2/guide/1144030069558324853442111678001",
       "files": [
         "content/articles/article89.md"
@@ -9534,7 +9824,7 @@
       "authority": "official-domain"
     },
     {
-      "url": "https://www.gz.gov.cn/gfxwj/sbmgfxwj/gzsylbzj/content/post_8689834.html",
+      "url": "https://www.gz.gov.cn/gfxwj/sbmgfxwj/gzsylbzj/content/post_11029016.html",
       "files": [
         "public/assets/city-policies.js"
       ],
@@ -10497,6 +10787,14 @@
       "authority": "manual-verification-required"
     },
     {
+      "url": "https://www.sjz.gov.cn/zmhd/zfxxdetail.jsp?id=585474",
+      "files": [
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://www.sjzgjj.cn/tzgg/2479.jhtml",
       "files": [
         "public/assets/city-policies.js"
@@ -10869,6 +11167,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://www.xiongan.gov.cn/20260930/e49d071db0dd4cac8d6cb6891d0070ad/c.html",
+      "files": [
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://www.xiongan.gov.cn/20261210/957a802b4d0d463885e876c18b0f7f6e/c.html",
       "files": [
         "content/articles/article117.md"
@@ -10957,6 +11263,14 @@
       "authority": "manual-verification-required"
     },
     {
+      "url": "https://wx12345.gzonline.gov.cn/km/showMsg?id=BEAFDBCFD",
+      "files": [
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://xahrss.xa.gov.cn/hdjl/zxrd/rsdl/2108815563589517314.html",
       "files": [
         "content/articles/article6.md"
@@ -11040,6 +11354,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://ybj.hunan.gov.cn/ybj/first113541/f4113601/202608/t20260831_34053450.html",
+      "files": [
+        "content/topics/social-fund.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://ybj.jiangsu.gov.cn/",
       "files": [
         "public/data/official-sites.json"
@@ -11075,7 +11397,9 @@
     {
       "url": "https://ybj.suzhou.gov.cn/szybj/zgylbx/202612/9c2c7647498e40d68b10e34ce5ae0e09.shtml",
       "files": [
-        "content/articles/article115.md"
+        "content/articles/article115.md",
+        "content/policies/jiangsu-social-base-2026.md",
+        "public/assets/city-policies.js"
       ],
       "discovery": false,
       "authority": "official-domain"

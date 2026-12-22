@@ -47,7 +47,8 @@ test('浙江正式全年参数与河北三险范围分开核对',()=>{
   for(const k of ['pension','unemployment','injury']){
    assert.equal(v[k+'Min'],4076);assert.equal(v[k+'Max'],20382);
   }
-  assert.equal(v.medicalMin,undefined);
+  assert.equal(v.medicalMin,city==='石家庄'?5955.25:undefined);
+  assert.equal(v.medicalMax,undefined);
   if(!['廊坊','雄安新区'].includes(city))assert.equal(v.fundMin,undefined);
   else assert.ok(!cityPolicy(city,'2026-10').evidence.fundMin.source.url.includes('rst.hebei.gov.cn'));
  }

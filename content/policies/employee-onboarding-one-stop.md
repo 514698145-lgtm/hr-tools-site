@@ -6,12 +6,14 @@ status: published
 category: 入职与人事
 keyPoint: 统一申请，分别核对办理结果
 scope: 员工录用政务联办；地方接入事项、条件和入口可能不同。
-checkedAt: '2026-10-16'
+checkedAt: '2026-12-22'
+updatedAt: '2026-12-22'
 reviewAfter: '2027-01-04'
 sources:
 - https://gjj.beijing.gov.cn/web/zwgk61/_300587/_300688/744016635/index.html
 - https://chinajob.mohrss.gov.cn/c/2023-08-10/384359.shtml
 - https://chinajob.mohrss.gov.cn/h5/c/2025-10-14/455134.shtml
+- https://www.beijing.gov.cn/zhengce/gwywj/202611/t20261117_4948789.html
 relatedTools: []
 seoTitle: 员工录用一件事能办什么？入职参保、档案和公积金联办
 seoDescription: 梳理员工录用一件事的业务范围与地方差异，区分统一申请、各事项结果和企业内部入职手续，附公开落地案例。
@@ -24,6 +26,8 @@ seoDescription: 梳理员工录用一件事的业务范围与地方差异，区�
 HR按员工实际情况选择需要办理的事项，核对身份、劳动关系、参保和公积金信息。提交后分别查看各事项反馈，遇到条件不符合或需补正的，继续按对应要求处理。
 
 联办服务不会替代劳动合同签署、岗位资料确认等企业内部手续，也不能据某城市宣传的事项数量推定所有城市相同。[重庆既有联办实践](https://chinajob.mohrss.gov.cn/c/2023-08-10/384359.shtml)可帮助理解地方业务组合的差异。
+
+录用后的公积金事项有单独时限。现行《住房公积金管理条例》第十五条规定，单位自录用之日起30日内办理缴存登记及职工账户设立或转移。新设立单位办理缴存登记与登记后开户的期限见第十四条。未通过联办完成时，按当地公积金中心的对应事项处理。[现行条例](https://www.beijing.gov.cn/zhengce/gwywj/202611/t20261117_4948789.html)。
 
 ## 公开落地案例：联办减少重复申请
 

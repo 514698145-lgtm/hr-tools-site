@@ -7,8 +7,8 @@ keyPoint: 正式基数5025—25127元
 status: published
 scope: 江苏普通企业职工2026年度社保基数；医保费率、公积金及特殊人员另按适用规定。
 checkedAt: '2026-10-16'
-updatedAt: '2026-11-27'
-reviewAfter: '2026-11-02'
+updatedAt: '2026-12-22'
+reviewAfter: '2027-01-04'
 sources:
 - https://jshrss.jiangsu.gov.cn/art/2026/10/8/art_77277_11838872.html
 - https://jshrss.jiangsu.gov.cn/art/2026/10/8/art_78497_11838875.html
@@ -16,6 +16,8 @@ sources:
 - https://jiangsu.chinatax.gov.cn/art/2023/4/14/art_22451_885.html
 - https://www.suzhou.gov.cn/szsrmzf/bmwj/202607/4ebad3bfb66a40a09eb0997a93899cd2.shtml
 - https://www.sipac.gov.cn/szgyyq/202601jlsfwyqjc/202606/2f3fa397b7e846d4a73bf1ab359436a6.shtml
+- https://jiangsu.chinatax.gov.cn/art/2026/11/13/art_8353_1800701.html
+- https://ybj.suzhou.gov.cn/szybj/zgylbx/202612/9c2c7647498e40d68b10e34ce5ae0e09.shtml
 relatedTools:
 - five-insurances-housing-fund
 seoTitle: 2026苏州社保基数上下限5025—25127元｜江苏正式标准与补差
@@ -43,6 +45,8 @@ HR应填写按当地规则申报的缴费工资。处于上下限之间，采用
 
 正式通知虽在10月公布，适用期仍为2026年全年。此前按暂行标准缴纳与正式标准形成的差额，按规定办理补差；通知允许在2026年底前分次或一次性缴纳，并明确相应补差期间不加收滞纳金和利息。不要把这项安排扩大为日常欠费都免滞纳金。[通知及政策解读](https://jshrss.jiangsu.gov.cn/art/2026/10/8/art_78497_11838875.html)。
 
+江苏税务说明，单位可以通过电子税务局或社保费管理客户端确认系统推送的补差数据。核对的是本次基数调整差额及2026年12月31日的补差安排。2027年缴费基数另看当期正式通知。[江苏税务12366办理说明](https://jiangsu.chinatax.gov.cn/art/2026/11/13/art_8353_1800701.html)。
+
 ## 公开服务实践：把政策讲到企业经办环节
 
 2026年6月，苏州工业园区官方报道，社保和公积金中心组织业务人员进企业、社区开展政策服务，讲解参保征缴等事项，并就企业提出的问题答疑。这里隐去企业和个人标识，仅保留已开展服务的事实。活动发生在正式基数公布前，不能用它证明10月金额，也不推断企业具体补差结果。[园区公开报道](https://www.sipac.gov.cn/szgyyq/202601jlsfwyqjc/202606/2f3fa397b7e846d4a73bf1ab359436a6.shtml)。
@@ -54,6 +58,8 @@ HR应填写按当地规则申报的缴费工资。处于上下限之间，采用
 年初采用的是暂行标准，正式文件公布后应按正式年度标准及经办补差安排核对。
 
 ### 苏州工业园区也按同一社保上下限吗？
+
+苏州医保局2026年12月职工参保登记表列明，园区以外基本医保单位7%、个人2%，单位生育0.8%，在职人员大额医疗费用社会共济基金每月5元。[苏州医保参保登记](https://ybj.suzhou.gov.cn/szybj/zgylbx/202612/9c2c7647498e40d68b10e34ce5ae0e09.shtml)。
 
 省级正式通知包含园区相关征收部门。园区单位基本医保费率6%适用于2026年4月1日至2027年3月31日，期间单列生育保险0.8%，在职职工个人基本医保2%及每月大额医疗费用社会共济基金5元。跨年核算时，费率、各险种基数及适用月份要分别确认。[园区费率表](https://www.sipspf.org.cn/publish/main/210/2022/20220111112007000004791/20220111112007000004791_.html)。
 
