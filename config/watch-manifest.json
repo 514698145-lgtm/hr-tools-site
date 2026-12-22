@@ -138,6 +138,10 @@
       "sha256": "6f0f17857bba9b93591a24a1672fd8427b37cc63a526940f006e34542e05b48d"
     },
     {
+      "path": "content/articles/article124.md",
+      "sha256": "addb07773d56b224307d568d8504542aaa0214d89a9a7470bd9dea770e8af9ca"
+    },
+    {
       "path": "content/articles/article13.md",
       "sha256": "0f89645a872106d9da912476a5c5e89b875febd0a58f7ecfd05e3f70347f6baa"
     },
@@ -1563,6 +1567,12 @@
     },
     {
       "path": "content/articles/article123.md",
+      "status": "published",
+      "checkedAt": "",
+      "reviewAfter": ""
+    },
+    {
+      "path": "content/articles/article124.md",
       "status": "published",
       "checkedAt": "",
       "reviewAfter": ""
@@ -6685,6 +6695,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://app.www.gov.cn/govdata/gov/202408/29/518774/article.html",
+      "files": [
+        "content/articles/article124.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://app.www.gov.cn/govdata/gov/202412/13/522679/articleNew.html",
       "files": [
         "content/policies/personal-pension-tax.md"
@@ -7076,6 +7094,14 @@
       "url": "https://chinajob.mohrss.gov.cn/c/2026-12-15/663009.shtml",
       "files": [
         "content/articles/article122.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://chinajob.mohrss.gov.cn/c/2026-12-21/664728.shtml",
+      "files": [
+        "content/articles/article124.md"
       ],
       "discovery": false,
       "authority": "official-domain"
@@ -9420,6 +9446,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://www.dhlh.gov.cn/rsj/Web/_F0_0_28D04GIGEN493X5TBAEXGGCM5Z.htm",
+      "files": [
+        "content/articles/article124.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://www.dxal.gov.cn/dxal/c100024/202610/c13_347857.shtml",
       "files": [
         "content/articles/article23.md"
@@ -9697,6 +9731,14 @@
       "url": "https://www.jotform.com/form-templates/probation-period-review-form",
       "files": [
         "public/data/hr-template-manifest.json"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
+      "url": "https://www.jxaevc.com/info/1011/84381.htm",
+      "files": [
+        "content/articles/article124.md"
       ],
       "discovery": false,
       "authority": "manual-verification-required"
