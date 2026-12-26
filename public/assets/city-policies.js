@@ -55,7 +55,8 @@ record(['上海'],{fundMin:2740,fundMax:37731,fundRateMax:7},source('上海公�
 record(['北京'],{pensionMin:7270,pensionMax:36348,medicalMin:7270,medicalMax:36348,unemploymentMin:7270,unemploymentMax:36348,injuryMin:7270,injuryMax:36348},source('北京2026五险基数','https://rsj.beijing.gov.cn/xxgk/2024zcjd/202608/t20260821_4831476.html'));
 record(['北京'],{pensionP:8,pensionC:16,unemploymentP:.5,unemploymentC:.5,medicalP:2,medicalC:9.8,medicalExtraC:0,birthC:0,fixedP:3,fixedC:0},source('北京市商务局2026投资指南：职工缴费表','https://sw.beijing.gov.cn/zwxx/swxx/202605/P020260512520283489932.pdf'));
 record(['北京'],{fundMin:2540,fundMax:36348,fundRateMax:12,fundRounding:0},source('北京2026公积金年度通知','https://gjj.beijing.gov.cn/web/zwgk61/2024zcwj/436433461/744103382/index.html'),'2026-07','2027-06');
-record(['天津'],{medicalP:2,medicalC:10.5,medicalExtraC:0,birthC:0},source('天津2026职工医保通知：普通单位，含生育','https://www.tj.gov.cn/zwgk/szfgb/xqk/2026/12/bmgfxwj/202607/t20260703_7329233.html'),'2026-03','2026-12');
+const tjMedical=source('天津职工医保通知：普通单位，含生育','https://www.tj.gov.cn/zwgk/szfgb/xqk/2026/12/bmgfxwj/202607/t20260703_7329233.html');
+record(['天津'],{medicalP:2,medicalC:10.5,medicalExtraC:0,birthC:0},tjMedical,'2026-03','2031-02');
 record(['苏州'],{medicalP:2,medicalC:7,birthC:.8,medicalExtraC:0,fixedP:5,fixedC:0},jsRates);
 record(['杭州'],{medicalP:2,medicalC:9.5,birthC:0,medicalExtraC:0},source('杭政函〔2025〕88号：2026年职工医保单位9.5%（含生育0.6%）、个人2%','https://zfgb.hangzhou.gov.cn/upload/default/bigfile/2025/10/15/20251015_ec3d3e35772bc2a066570411d334c03f.pdf'),'2026-01');
 const szMedical2026=source('深圳医保：2026年度职工医保及生育缴费基数','https://hsa.sz.gov.cn/xwzx/tzgg/content/post_12567884.html');
@@ -71,6 +72,7 @@ export const medicalPlans={
  '苏州':[['wj','苏州 · 吴江普通企业职工'],['sip','苏州 · 工业园区普通企业职工'],['other','苏州 · 其他区域普通企业职工（园区除外）']],
  '东莞':[['dgSingle','东莞 · 单建统筹'],['dgAccount','东莞 · 统账结合（有个人账户）'],['dgNoAccount','东莞 · 统账结合（无个人账户）']],
  '中山':[['zsAccount','中山 · 统账结合'],['zsSingle','中山 · 单建统筹']],
+ '珠海':[['zhAccount','珠海 · 统账结合（在职职工）'],['zhSingle','珠海 · 单建统筹（在职职工）']],
  '惠州':[['hzAccount','惠州 · 统账结合（在职职工）'],['hzSingle','惠州 · 单建统筹（在职职工）']]
 };
 for(const r of records.苏州)if(r.values.medicalP!==undefined)r.plan='wj';
@@ -135,7 +137,8 @@ record(['石家庄'],{medicalP:2,medicalC:6.5,birthC:1},sjzMedicalRates,'2026-07
 const sjzFund=source('石家庄公积金：石公积金〔2026〕10号，含区县及低于5588的审核条件','https://www.sjzgjj.cn/tzgg/2479.jhtml');
 record(['石家庄'],{fundMax:27938},sjzFund,'2026-07','2027-06');
 record(['廊坊'],{fundMin:2380,fundMax:30261},source('廊坊公积金：2026年度缴存基数调整（官方图文）','https://www.lfzfgjj.net/website/notice-announ-detail.html?seqno=9071&itemId=09'),'2026-07','2027-06');
-record(['天津'],{fundMin:2510,fundMax:28917},source('天津公积金：2026年度缴存额调整政策解读','https://www.zfgjj.cn/tjgjjcms/mainSiteApp/content/app_zwgk/app_zcwj/app_zcjd/app_zcjd/379429.html'),'2026-07','2027-06');
+const tjFund=source('津公积金委〔2026〕3号：2026年住房公积金缴存额调整通知','https://www.zfgjj.cn/tjgjjcms/mainSiteApp/content/app_zwgk/app_zcwj/app_bsgfxwj/app_bsgfxwj/379421.html');
+record(['天津'],{fundMin:2510,fundMax:28917},tjFund,'2026-07','2027-06');
 // Independent source fields are merged; an old transition notice cannot override the annual notice.
 const zsFund=source('中山公积金：2026年度缴存基数与缴存额调整','https://zszfgjj.zs.gov.cn/gkmlpt/content/2/2630/post_2630600.html');
 record(['中山'],{fundMin:2080,fundMax:29430,fundRateMax:12},zsFund,'2026-07','2026-08');
@@ -173,6 +176,20 @@ record(['雄安新区'],{fundMin:2380,fundRateMax:12},xaFund,'2026-07','2027-06'
 // Scope notes travel with both the form and calculation/export. A single city-wide
 // minimum must not silently replace a district, employment or approval condition.
 const policyNote=(city,note,src,from,to)=>{record([city],{},src,from,to);records[city].at(-1).note=note;};
+policyNote('天津','2026年1月至6月新招用、新调入职工，公积金仍按在新单位缴存首月的全月应发工资核定。请核对公积金工资。',tjFund,'2026-07','2027-06');
+policyNote('天津','普通单位医保费率已含生育保险。津政发〔2006〕104号规定的困难企业另按核定口径办理。',tjMedical,'2026-03','2031-02');
+const zhMedical26=source('珠医保〔2025〕62号政策问答：2026年度职工医保缴费表','https://zhsi.zhuhai.gov.cn/zcjd/content/mpost_3863065.html');
+const zhMedical27=source('珠医保〔2026〕79号：2027年度职工医保缴费表','https://www.zhuhai.gov.cn/zw/fggw/qtwj/qtbmzcwj/content/post_3969701.html');
+for(const [year,medicalMin,medicalMax,src] of [[2026,4775,27549,zhMedical26],[2027,5521,27603,zhMedical27]]){
+ const from=year+'-01',to=year+'-12';
+ record(['珠海'],{medicalMin,medicalMax,birthC:0,medicalExtraC:0},src,from,to);
+ planRecord('珠海','zhAccount',{medicalP:1.5,medicalC:6},src,from,to);
+ planRecord('珠海','zhSingle',{medicalP:0,medicalC:3},src,from,to);
+ policyNote('珠海','单位在职职工医保费率已含生育保险0.5%，无需另加。',src,from,to);
+}
+const zhCare=source('珠医保〔2026〕72号：单位职工长期护理保险','https://www.zhuhai.gov.cn/zw/fggw/gfxwj/bmgfxwj/content/post_3969065.html');
+record(['珠海'],{longTermCareP:.15,longTermCareC:.15},zhCare,'2027-01','2031-12');
+policyNote('珠海','在职职工长护险与医保共用基数，单位和个人各缴0.15%。退休人员、灵活就业人员不适用本表。',zhCare,'2027-01','2031-12');
 const szFund=source('苏州公积金中心：2026年度缴存基数、缴存比例和核准例外','https://www.suzhou.gov.cn/szsrmzf/bmwj/202607/4ebad3bfb66a40a09eb0997a93899cd2.shtml');
 record(['苏州'],{fundMax:40600,fundRateMax:12},szFund,'2026-07','2027-06');
 policyNote('苏州','公积金上限40600元。通常按本市社保最低缴费基数（2026年5025元）作为下限；低于该值须经公积金中心核准，且不得低于本市最低月工资标准。请填写本人已核定基数。',szFund,'2026-07','2026-12');
@@ -189,7 +206,9 @@ policyNote('石家庄','2026年下半年职工医保及生育最低基数为5955
 policyNote('石家庄','公积金下限按区县为2380、2230或2080元；上年月均工资低于5588元，调整基数须经所属管理部审核。请填写已核定基数。',sjzFund,'2026-07','2027-06');
 policyNote('中山','公积金：9月起新参加工作、新调入职工下限2300元；存量职工到2027年度再调整。请填写员工已核定基数。',source('中山公积金：最低工资调整后的人员适用范围','https://zszfgjj.zs.gov.cn/tzgg/content/post_2646242.html'),'2026-09','2027-06');
 policyNote('中山','2026年12月起，职工医保、生育保险、长护险分别核算。长护险与医保同基数，单位和个人各缴0.15%；系统已计入，请勿重复填报。',zsMedicalUpdate,'2026-12','2027-12');
-policyNote('佛山','公积金：9月起新参加工作、新调入职工下限2300元；存量职工仍为2080元，2027年7月起调整。人员类别未自动区分，请填写已核定基数。',source('顺德区政府：佛山公积金缴存下限调整通知','https://sdjy.shunde.gov.cn/index.php/index/policy/detail.html?columnName=%E6%94%BF%E7%AD%96%E6%B3%95%E8%A7%84&id=3590'),'2026-09','2026-12');
+const fsFundFloor=source('顺德区政府：佛山公积金缴存下限调整通知','https://sdjy.shunde.gov.cn/index.php/index/policy/detail.html?columnName=%E6%94%BF%E7%AD%96%E6%B3%95%E8%A7%84&id=3590');
+policyNote('佛山','单位办理职工新增业务，申报从2026年9月起缴存的，公积金下限2300元。存量职工过渡期不低于2080元，最迟按2027年7月所属期执行新下限。请填已核定基数。',fsFundFloor,'2026-09','2027-06');
+record(['佛山'],{fundMin:2300},fsFundFloor,'2027-07','2028-06');
 policyNote('江门','公积金：9月起新参加工作、新调入职工下限2040元；原低基数须在2027年7月31日前调整，过渡期不默认统一下限。请填写员工已核定基数。',source('江门公积金：江房金字〔2026〕25号，下限分人员执行','https://www.jiangmen.gov.cn/bmpd/jmszfhcxjsj/zfgl/gjjzc/gjzc/content/post_3544755.html'),'2026-09','2027-06');
 for(const city of regions.浙江.filter(name=>name!=='嘉兴')){
  policyNote(city,'医保：历史月份调基与补差按当地执行。暂未确认该月份的医保上下限，请填当月经办核定基数。',zjBase,'2026-01','2026-10');
@@ -212,5 +231,5 @@ export function cityPolicy(city,month,context={}){
  if(!/^\d{4}-(0[1-9]|1[0-2])$/.test(String(month)))throw Error('请选择有效缴费月份');
  const all=records[city]||[],active=all.filter(x=>month>=x.from&&month<=x.to&&x.status==='已核验'&&(!x.plan||x.plan===context.medicalPlan));
  const values={},evidence={};for(const row of active)for(const [key,value]of Object.entries(row.values)){values[key]=value;evidence[key]=row;}
- return {city,month,values,evidence,notes:active.filter(r=>r.note).map(r=>({text:r.note,source:r.source})),sources:[...new Map(active.map(r=>[r.source.url,r])).values()],historical:all.filter(x=>x.to<month),pending:all.filter(x=>x.status!=='已核验'),unsupported:false,version:`city-20261222/${city}/${month}/${context.medicalPlan||'standard'}`};
+ return {city,month,values,evidence,notes:active.filter(r=>r.note).map(r=>({text:r.note,source:r.source})),sources:[...new Map(active.map(r=>[r.source.url,r])).values()],historical:all.filter(x=>x.to<month),pending:all.filter(x=>x.status!=='已核验'),unsupported:false,version:`city-20261226/${city}/${month}/${context.medicalPlan||'standard'}`};
 }

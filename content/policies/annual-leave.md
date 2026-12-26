@@ -6,9 +6,12 @@ description: 年休假按累计工作时间判断，不只看本单位工龄。�
 keyPoint: 5 / 10 / 15天
 status: published
 scope: 全国一般规则；注意不享受当年年休假的法定情形。
-checkedAt: '2026-10-16'
+checkedAt: '2026-12-26'
+updatedAt: '2026-12-26'
 reviewAfter: '2027-01-04'
 sources:
+- https://rlsbj.cq.gov.cn/zwgk_182/fdzdgknr/lzyj/rsbgz/202103/t20210305_8969159.html
+- https://www.suzhou.gov.cn/szsrmzf/mszx/202612/b49fce36f1e743bdabc315ecb2fcf6db.shtml
 - https://xzfg.moj.gov.cn/front/law/detail?LawID=208
 - https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020211229590352867273.pdf
 - https://hrss.suzhou.gov.cn/jsszhrss/12333rdzx/202601/01a8fa9c07d14db18315a552597f48df.shtml
@@ -25,7 +28,7 @@ seoDescription: 年休假按累计工作时间判断，不只看本单位工龄�
 | --- | --- |
 | 满1年、不满10年 | 5天 |
 | 满10年、不满20年 | 10天 |
-| 满20年 | 15天 |
+| 满20年及以上 | 15天 |
 
 法定休假日、休息日不占这些天数。入职、离职当年的可享天数还要按[年休假折算规则](/policies/annual-leave-proration/)核算，不能直接发放全年额度。
 
@@ -34,6 +37,12 @@ seoDescription: 年休假按累计工作时间判断，不只看本单位工龄�
 条例第四条列明：依法享受的寒暑假多于年休假；事假累计20天以上且单位按规定不扣工资；累计工作满1年不满10年、满10年不满20年、满20年以上的员工，病假分别累计达到2个月、3个月、4个月。不能把任何一次请病假都当作取消年休假的理由。
 
 HR核对的是连续工作条件、累计工作证明、当年假期记录三类信息。国家规定的产假等不计入年休假，企业自设福利假是否额外提供则看相应制度。
+
+## 年底没休完，能直接清零吗？
+
+不能仅因到了12月31日就清零。企业确因生产、工作特点需要跨年度安排的，应征得职工本人同意，可以跨一个年度安排。先核对剩余天数、已安排的休假日期和职工意见，区分跨年安排与应休未休的工资处理。[苏州政府年休假提示](https://www.suzhou.gov.cn/szsrmzf/mszx/202612/b49fce36f1e743bdabc315ecb2fcf6db.shtml)
+
+还有一种情况要单独记录。职工已经享受当年年休假，之后在同一年度内又符合条例第四条第二至五项的事假或病假条件之一，按[企业实施办法第八条](https://rlsbj.cq.gov.cn/zwgk_182/fdzdgknr/lzyj/rsbgz/202103/t20210305_8969159.html)，不享受下一年度年休假。寒暑假情形不在这条规定之内。
 
 ## 公开实践：把休假安排落到台账
 

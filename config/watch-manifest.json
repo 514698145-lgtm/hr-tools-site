@@ -47,7 +47,7 @@
     },
     {
       "path": "content/articles/article103.md",
-      "sha256": "b2d22344f1f98320527e17cf9c22062b5bae6bbcffd2f289e910636670d69c1b"
+      "sha256": "b57c7697bbf108722cfa8068a71925258954f019c2e2f4c48abf7e29f980bdf3"
     },
     {
       "path": "content/articles/article104.md",
@@ -115,7 +115,7 @@
     },
     {
       "path": "content/articles/article119.md",
-      "sha256": "6bacde0a39112ac12d50f6d0b0c8b52b9df135bcc6953ca64752a85769d9bda7"
+      "sha256": "437b216232fa0e35d14b450a32ace3ff0d9742f1657cb0ed412c27f6bd1149ff"
     },
     {
       "path": "content/articles/article12.md",
@@ -135,7 +135,7 @@
     },
     {
       "path": "content/articles/article123.md",
-      "sha256": "6f0f17857bba9b93591a24a1672fd8427b37cc63a526940f006e34542e05b48d"
+      "sha256": "a0b488223a62cd5cbfe32df05925be9630a2308a432acbf904f8891668c498da"
     },
     {
       "path": "content/articles/article124.md",
@@ -559,7 +559,7 @@
     },
     {
       "path": "content/guide.md",
-      "sha256": "dfe06d62d3bd79acac8f850592047e8745e9c8691abc159d6f5133460fb75e27"
+      "sha256": "90240081958e572b923d8ba4329f9c851528cd39f3f8095fce6ecc81f0a532b4"
     },
     {
       "path": "content/policies/annual-bonus-tax.md",
@@ -571,7 +571,7 @@
     },
     {
       "path": "content/policies/annual-leave.md",
-      "sha256": "eb6885ea4655698d00497026e9b426310bf96d5501d1a1cca477e96749d8d841"
+      "sha256": "04dafc4241d7d3f5154fa3ae3e17c496b191943fc9a96e8a3cd4a1fbbed10629"
     },
     {
       "path": "content/policies/child-education-deduction.md",
@@ -599,7 +599,7 @@
     },
     {
       "path": "content/policies/jiangsu-social-base-2026.md",
-      "sha256": "df13bb1a376d1f61faf6d1d9997f8b85ba4bd748c062081eabc7f2230d11b95d"
+      "sha256": "7770d9153c9fe6e3c0cb689c299571d399981e813ac09f92679c240ea358ad3f"
     },
     {
       "path": "content/policies/labor-dispatch-limit.md",
@@ -747,7 +747,7 @@
     },
     {
       "path": "public/assets/city-policies.js",
-      "sha256": "0eacf5e2f2d7ada540128a2d0c2ad6dd8d9d084494d7bdf0b7b214384da712df"
+      "sha256": "e8f747a833d262c5962938cce6c01063c46b03bc0431853a3b075943d17577e0"
     },
     {
       "path": "public/assets/contact-widget.css",
@@ -2222,7 +2222,7 @@
     {
       "path": "content/policies/annual-leave.md",
       "status": "published",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-12-26",
       "reviewAfter": "2027-01-04"
     },
     {
@@ -2264,7 +2264,7 @@
     {
       "path": "content/policies/jiangsu-social-base-2026.md",
       "status": "published",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-12-26",
       "reviewAfter": "2027-01-04"
     },
     {
@@ -4869,6 +4869,148 @@
       "status": "已核验"
     },
     {
+      "city": "珠海",
+      "values": {
+        "medicalMin": 4775,
+        "medicalMax": 27549,
+        "birthC": 0,
+        "medicalExtraC": 0
+      },
+      "source": {
+        "label": "珠医保〔2025〕62号政策问答：2026年度职工医保缴费表",
+        "url": "https://zhsi.zhuhai.gov.cn/zcjd/content/mpost_3863065.html"
+      },
+      "from": "2026-01",
+      "to": "2026-12",
+      "status": "已核验"
+    },
+    {
+      "city": "珠海",
+      "values": {
+        "medicalP": 1.5,
+        "medicalC": 6
+      },
+      "source": {
+        "label": "珠医保〔2025〕62号政策问答：2026年度职工医保缴费表",
+        "url": "https://zhsi.zhuhai.gov.cn/zcjd/content/mpost_3863065.html"
+      },
+      "from": "2026-01",
+      "to": "2026-12",
+      "status": "已核验",
+      "plan": "zhAccount"
+    },
+    {
+      "city": "珠海",
+      "values": {
+        "medicalP": 0,
+        "medicalC": 3
+      },
+      "source": {
+        "label": "珠医保〔2025〕62号政策问答：2026年度职工医保缴费表",
+        "url": "https://zhsi.zhuhai.gov.cn/zcjd/content/mpost_3863065.html"
+      },
+      "from": "2026-01",
+      "to": "2026-12",
+      "status": "已核验",
+      "plan": "zhSingle"
+    },
+    {
+      "city": "珠海",
+      "values": {},
+      "source": {
+        "label": "珠医保〔2025〕62号政策问答：2026年度职工医保缴费表",
+        "url": "https://zhsi.zhuhai.gov.cn/zcjd/content/mpost_3863065.html"
+      },
+      "from": "2026-01",
+      "to": "2026-12",
+      "status": "已核验",
+      "note": "单位在职职工医保费率已含生育保险0.5%，无需另加。"
+    },
+    {
+      "city": "珠海",
+      "values": {
+        "medicalMin": 5521,
+        "medicalMax": 27603,
+        "birthC": 0,
+        "medicalExtraC": 0
+      },
+      "source": {
+        "label": "珠医保〔2026〕79号：2027年度职工医保缴费表",
+        "url": "https://www.zhuhai.gov.cn/zw/fggw/qtwj/qtbmzcwj/content/post_3969701.html"
+      },
+      "from": "2027-01",
+      "to": "2027-12",
+      "status": "已核验"
+    },
+    {
+      "city": "珠海",
+      "values": {
+        "medicalP": 1.5,
+        "medicalC": 6
+      },
+      "source": {
+        "label": "珠医保〔2026〕79号：2027年度职工医保缴费表",
+        "url": "https://www.zhuhai.gov.cn/zw/fggw/qtwj/qtbmzcwj/content/post_3969701.html"
+      },
+      "from": "2027-01",
+      "to": "2027-12",
+      "status": "已核验",
+      "plan": "zhAccount"
+    },
+    {
+      "city": "珠海",
+      "values": {
+        "medicalP": 0,
+        "medicalC": 3
+      },
+      "source": {
+        "label": "珠医保〔2026〕79号：2027年度职工医保缴费表",
+        "url": "https://www.zhuhai.gov.cn/zw/fggw/qtwj/qtbmzcwj/content/post_3969701.html"
+      },
+      "from": "2027-01",
+      "to": "2027-12",
+      "status": "已核验",
+      "plan": "zhSingle"
+    },
+    {
+      "city": "珠海",
+      "values": {},
+      "source": {
+        "label": "珠医保〔2026〕79号：2027年度职工医保缴费表",
+        "url": "https://www.zhuhai.gov.cn/zw/fggw/qtwj/qtbmzcwj/content/post_3969701.html"
+      },
+      "from": "2027-01",
+      "to": "2027-12",
+      "status": "已核验",
+      "note": "单位在职职工医保费率已含生育保险0.5%，无需另加。"
+    },
+    {
+      "city": "珠海",
+      "values": {
+        "longTermCareP": 0.15,
+        "longTermCareC": 0.15
+      },
+      "source": {
+        "label": "珠医保〔2026〕72号：单位职工长期护理保险",
+        "url": "https://www.zhuhai.gov.cn/zw/fggw/gfxwj/bmgfxwj/content/post_3969065.html"
+      },
+      "from": "2027-01",
+      "to": "2031-12",
+      "status": "已核验"
+    },
+    {
+      "city": "珠海",
+      "values": {},
+      "source": {
+        "label": "珠医保〔2026〕72号：单位职工长期护理保险",
+        "url": "https://www.zhuhai.gov.cn/zw/fggw/gfxwj/bmgfxwj/content/post_3969065.html"
+      },
+      "from": "2027-01",
+      "to": "2031-12",
+      "status": "已核验",
+      "note": "在职职工长护险与医保共用基数，单位和个人各缴0.15%。退休人员、灵活就业人员不适用本表。"
+    },
+    {
       "city": "佛山",
       "values": {
         "pensionMin": 5510
@@ -4989,9 +5131,22 @@
         "url": "https://sdjy.shunde.gov.cn/index.php/index/policy/detail.html?columnName=%E6%94%BF%E7%AD%96%E6%B3%95%E8%A7%84&id=3590"
       },
       "from": "2026-09",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验",
-      "note": "公积金：9月起新参加工作、新调入职工下限2300元；存量职工仍为2080元，2027年7月起调整。人员类别未自动区分，请填写已核定基数。"
+      "note": "单位办理职工新增业务，申报从2026年9月起缴存的，公积金下限2300元。存量职工过渡期不低于2080元，最迟按2027年7月所属期执行新下限。请填已核定基数。"
+    },
+    {
+      "city": "佛山",
+      "values": {
+        "fundMin": 2300
+      },
+      "source": {
+        "label": "顺德区政府：佛山公积金缴存下限调整通知",
+        "url": "https://sdjy.shunde.gov.cn/index.php/index/policy/detail.html?columnName=%E6%94%BF%E7%AD%96%E6%B3%95%E8%A7%84&id=3590"
+      },
+      "from": "2027-07",
+      "to": "2028-06",
+      "status": "已核验"
     },
     {
       "city": "惠州",
@@ -6813,11 +6968,11 @@
         "birthC": 0
       },
       "source": {
-        "label": "天津2026职工医保通知：普通单位，含生育",
+        "label": "天津职工医保通知：普通单位，含生育",
         "url": "https://www.tj.gov.cn/zwgk/szfgb/xqk/2026/12/bmgfxwj/202607/t20260703_7329233.html"
       },
       "from": "2026-03",
-      "to": "2026-12",
+      "to": "2031-02",
       "status": "已核验"
     },
     {
@@ -6861,12 +7016,36 @@
         "fundMax": 28917
       },
       "source": {
-        "label": "天津公积金：2026年度缴存额调整政策解读",
-        "url": "https://www.zfgjj.cn/tjgjjcms/mainSiteApp/content/app_zwgk/app_zcwj/app_zcjd/app_zcjd/379429.html"
+        "label": "津公积金委〔2026〕3号：2026年住房公积金缴存额调整通知",
+        "url": "https://www.zfgjj.cn/tjgjjcms/mainSiteApp/content/app_zwgk/app_zcwj/app_bsgfxwj/app_bsgfxwj/379421.html"
       },
       "from": "2026-07",
       "to": "2027-06",
       "status": "已核验"
+    },
+    {
+      "city": "天津",
+      "values": {},
+      "source": {
+        "label": "津公积金委〔2026〕3号：2026年住房公积金缴存额调整通知",
+        "url": "https://www.zfgjj.cn/tjgjjcms/mainSiteApp/content/app_zwgk/app_zcwj/app_bsgfxwj/app_bsgfxwj/379421.html"
+      },
+      "from": "2026-07",
+      "to": "2027-06",
+      "status": "已核验",
+      "note": "2026年1月至6月新招用、新调入职工，公积金仍按在新单位缴存首月的全月应发工资核定。请核对公积金工资。"
+    },
+    {
+      "city": "天津",
+      "values": {},
+      "source": {
+        "label": "天津职工医保通知：普通单位，含生育",
+        "url": "https://www.tj.gov.cn/zwgk/szfgb/xqk/2026/12/bmgfxwj/202607/t20260703_7329233.html"
+      },
+      "from": "2026-03",
+      "to": "2031-02",
+      "status": "已核验",
+      "note": "普通单位医保费率已含生育保险。津政发〔2006〕104号规定的困难企业另按核定口径办理。"
     }
   ],
   "sources": [
@@ -8544,6 +8723,14 @@
       "url": "https://rlsbj.cq.gov.cn/zwgk_182/fdzdgknr/lzyj/rsbgz/202103/t20210305_8969112.html",
       "files": [
         "content/articles/article111.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://rlsbj.cq.gov.cn/zwgk_182/fdzdgknr/lzyj/rsbgz/202103/t20210305_8969159.html",
+      "files": [
+        "content/policies/annual-leave.md"
       ],
       "discovery": false,
       "authority": "official-domain"
@@ -10908,6 +11095,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://www.suzhou.gov.cn/szsrmzf/mszx/202612/b49fce36f1e743bdabc315ecb2fcf6db.shtml",
+      "files": [
+        "content/policies/annual-leave.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://www.sz.gov.cn/hdjlpt/detail?pid=3072960",
       "files": [
         "public/assets/app.js",
@@ -11215,7 +11410,7 @@
       "authority": "official-domain"
     },
     {
-      "url": "https://www.zfgjj.cn/tjgjjcms/mainSiteApp/content/app_zwgk/app_zcwj/app_zcjd/app_zcjd/379429.html",
+      "url": "https://www.zfgjj.cn/tjgjjcms/mainSiteApp/content/app_zwgk/app_zcwj/app_bsgfxwj/app_bsgfxwj/379421.html",
       "files": [
         "public/assets/city-policies.js"
       ],
@@ -11229,6 +11424,22 @@
       ],
       "discovery": true,
       "authority": "manual-verification-required"
+    },
+    {
+      "url": "https://www.zhuhai.gov.cn/zw/fggw/gfxwj/bmgfxwj/content/post_3969065.html",
+      "files": [
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://www.zhuhai.gov.cn/zw/fggw/qtwj/qtbmzcwj/content/post_3969701.html",
+      "files": [
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
     },
     {
       "url": "https://www.zjb.zj.gov.cn/bbdt/bbdt/art/2026/art_0cc1f54c156c470a8eb1c979ae6ff996.html",
@@ -11510,6 +11721,14 @@
     },
     {
       "url": "https://zhejiang.chinatax.gov.cn/art/2025/12/11/art_13314_645797.html",
+      "files": [
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://zhsi.zhuhai.gov.cn/zcjd/content/mpost_3863065.html",
       "files": [
         "public/assets/city-policies.js"
       ],
