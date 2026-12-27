@@ -527,7 +527,7 @@
     },
     {
       "path": "content/cities/beijing.md",
-      "sha256": "a7a5b8c63fe911f5db5c80ae45eea1af515f87dc2d0480892ae8d40e13693806"
+      "sha256": "426893d905f70d94509d7da9de541187f55f930d4f894ff823a712756d26a621"
     },
     {
       "path": "content/cities/lianyungang.md",
@@ -559,7 +559,7 @@
     },
     {
       "path": "content/guide.md",
-      "sha256": "90240081958e572b923d8ba4329f9c851528cd39f3f8095fce6ecc81f0a532b4"
+      "sha256": "782898e3eddfb021c2672f4158b4a6b62a70609f098800ec210dee8f46bb2af4"
     },
     {
       "path": "content/policies/annual-bonus-tax.md",
@@ -747,7 +747,7 @@
     },
     {
       "path": "public/assets/city-policies.js",
-      "sha256": "e8f747a833d262c5962938cce6c01063c46b03bc0431853a3b075943d17577e0"
+      "sha256": "c538bcf8216f2c50f5fa52f3cf8f9277cf53b3f9b5dfa7641342762525db5882"
     },
     {
       "path": "public/assets/contact-widget.css",
@@ -1207,7 +1207,7 @@
     },
     {
       "path": "scripts/audit_contribution_fields.mjs",
-      "sha256": "f89c5ef52a4859b05aef472df6a6483ccdd962203dacf57d5f753dadbff9619a"
+      "sha256": "50c66e37141a6cd2080443abb3651916c4ba096b0470cb3f034b8665e07bbf0e"
     },
     {
       "path": "scripts/build.py",
@@ -2479,7 +2479,19 @@
       "city": "南京",
       "values": {
         "pensionP": 8,
-        "pensionC": 16,
+        "pensionC": 16
+      },
+      "source": {
+        "label": "江苏省政府：企业职工基本养老保险省级统筹，单位16%和个人8%",
+        "url": "https://www.jiangsu.gov.cn/art/2020/6/10/art_46143_9204372.html"
+      },
+      "from": "2026-07",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "南京",
+      "values": {
         "unemploymentP": 0.5,
         "unemploymentC": 0.5
       },
@@ -2530,7 +2542,19 @@
       "city": "无锡",
       "values": {
         "pensionP": 8,
-        "pensionC": 16,
+        "pensionC": 16
+      },
+      "source": {
+        "label": "江苏省政府：企业职工基本养老保险省级统筹，单位16%和个人8%",
+        "url": "https://www.jiangsu.gov.cn/art/2020/6/10/art_46143_9204372.html"
+      },
+      "from": "2026-07",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "无锡",
+      "values": {
         "unemploymentP": 0.5,
         "unemploymentC": 0.5
       },
@@ -2581,7 +2605,19 @@
       "city": "徐州",
       "values": {
         "pensionP": 8,
-        "pensionC": 16,
+        "pensionC": 16
+      },
+      "source": {
+        "label": "江苏省政府：企业职工基本养老保险省级统筹，单位16%和个人8%",
+        "url": "https://www.jiangsu.gov.cn/art/2020/6/10/art_46143_9204372.html"
+      },
+      "from": "2026-07",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "徐州",
+      "values": {
         "unemploymentP": 0.5,
         "unemploymentC": 0.5
       },
@@ -2617,7 +2653,19 @@
       "city": "常州",
       "values": {
         "pensionP": 8,
-        "pensionC": 16,
+        "pensionC": 16
+      },
+      "source": {
+        "label": "江苏省政府：企业职工基本养老保险省级统筹，单位16%和个人8%",
+        "url": "https://www.jiangsu.gov.cn/art/2020/6/10/art_46143_9204372.html"
+      },
+      "from": "2026-07",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "常州",
+      "values": {
         "unemploymentP": 0.5,
         "unemploymentC": 0.5
       },
@@ -2683,7 +2731,19 @@
       "city": "苏州",
       "values": {
         "pensionP": 8,
-        "pensionC": 16,
+        "pensionC": 16
+      },
+      "source": {
+        "label": "江苏省政府：企业职工基本养老保险省级统筹，单位16%和个人8%",
+        "url": "https://www.jiangsu.gov.cn/art/2020/6/10/art_46143_9204372.html"
+      },
+      "from": "2026-07",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "苏州",
+      "values": {
         "unemploymentP": 0.5,
         "unemploymentC": 0.5
       },
@@ -2817,7 +2877,7 @@
         "url": "https://ybj.suzhou.gov.cn/szybj/zgylbx/202612/9c2c7647498e40d68b10e34ce5ae0e09.shtml"
       },
       "from": "2026-12",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验",
       "plan": "wj"
     },
@@ -2836,7 +2896,7 @@
         "url": "https://ybj.suzhou.gov.cn/szybj/zgylbx/202612/9c2c7647498e40d68b10e34ce5ae0e09.shtml"
       },
       "from": "2026-12",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验",
       "plan": "other"
     },
@@ -2850,7 +2910,7 @@
         "url": "https://ybj.suzhou.gov.cn/szybj/zcfg/202608/23b2f70f8dc0483eb58d89c97f2e07a4.shtml"
       },
       "from": "2026-10",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -2915,7 +2975,19 @@
       "city": "南通",
       "values": {
         "pensionP": 8,
-        "pensionC": 16,
+        "pensionC": 16
+      },
+      "source": {
+        "label": "江苏省政府：企业职工基本养老保险省级统筹，单位16%和个人8%",
+        "url": "https://www.jiangsu.gov.cn/art/2020/6/10/art_46143_9204372.html"
+      },
+      "from": "2026-07",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "南通",
+      "values": {
         "unemploymentP": 0.5,
         "unemploymentC": 0.5
       },
@@ -2951,7 +3023,19 @@
       "city": "连云港",
       "values": {
         "pensionP": 8,
-        "pensionC": 16,
+        "pensionC": 16
+      },
+      "source": {
+        "label": "江苏省政府：企业职工基本养老保险省级统筹，单位16%和个人8%",
+        "url": "https://www.jiangsu.gov.cn/art/2020/6/10/art_46143_9204372.html"
+      },
+      "from": "2026-07",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "连云港",
+      "values": {
         "unemploymentP": 0.5,
         "unemploymentC": 0.5
       },
@@ -3003,7 +3087,19 @@
       "city": "淮安",
       "values": {
         "pensionP": 8,
-        "pensionC": 16,
+        "pensionC": 16
+      },
+      "source": {
+        "label": "江苏省政府：企业职工基本养老保险省级统筹，单位16%和个人8%",
+        "url": "https://www.jiangsu.gov.cn/art/2020/6/10/art_46143_9204372.html"
+      },
+      "from": "2026-07",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "淮安",
+      "values": {
         "unemploymentP": 0.5,
         "unemploymentC": 0.5
       },
@@ -3039,7 +3135,19 @@
       "city": "盐城",
       "values": {
         "pensionP": 8,
-        "pensionC": 16,
+        "pensionC": 16
+      },
+      "source": {
+        "label": "江苏省政府：企业职工基本养老保险省级统筹，单位16%和个人8%",
+        "url": "https://www.jiangsu.gov.cn/art/2020/6/10/art_46143_9204372.html"
+      },
+      "from": "2026-07",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "盐城",
+      "values": {
         "unemploymentP": 0.5,
         "unemploymentC": 0.5
       },
@@ -3101,7 +3209,19 @@
       "city": "扬州",
       "values": {
         "pensionP": 8,
-        "pensionC": 16,
+        "pensionC": 16
+      },
+      "source": {
+        "label": "江苏省政府：企业职工基本养老保险省级统筹，单位16%和个人8%",
+        "url": "https://www.jiangsu.gov.cn/art/2020/6/10/art_46143_9204372.html"
+      },
+      "from": "2026-07",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "扬州",
+      "values": {
         "unemploymentP": 0.5,
         "unemploymentC": 0.5
       },
@@ -3137,7 +3257,19 @@
       "city": "镇江",
       "values": {
         "pensionP": 8,
-        "pensionC": 16,
+        "pensionC": 16
+      },
+      "source": {
+        "label": "江苏省政府：企业职工基本养老保险省级统筹，单位16%和个人8%",
+        "url": "https://www.jiangsu.gov.cn/art/2020/6/10/art_46143_9204372.html"
+      },
+      "from": "2026-07",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "镇江",
+      "values": {
         "unemploymentP": 0.5,
         "unemploymentC": 0.5
       },
@@ -3173,7 +3305,19 @@
       "city": "泰州",
       "values": {
         "pensionP": 8,
-        "pensionC": 16,
+        "pensionC": 16
+      },
+      "source": {
+        "label": "江苏省政府：企业职工基本养老保险省级统筹，单位16%和个人8%",
+        "url": "https://www.jiangsu.gov.cn/art/2020/6/10/art_46143_9204372.html"
+      },
+      "from": "2026-07",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "泰州",
+      "values": {
         "unemploymentP": 0.5,
         "unemploymentC": 0.5
       },
@@ -3235,7 +3379,19 @@
       "city": "宿迁",
       "values": {
         "pensionP": 8,
-        "pensionC": 16,
+        "pensionC": 16
+      },
+      "source": {
+        "label": "江苏省政府：企业职工基本养老保险省级统筹，单位16%和个人8%",
+        "url": "https://www.jiangsu.gov.cn/art/2020/6/10/art_46143_9204372.html"
+      },
+      "from": "2026-07",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "宿迁",
+      "values": {
         "unemploymentP": 0.5,
         "unemploymentC": 0.5
       },
@@ -3257,7 +3413,7 @@
         "url": "https://zhejiang.chinatax.gov.cn/art/2025/1/21/art_22104_630903.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -3270,7 +3426,7 @@
         "url": "https://zhejiang.chinatax.gov.cn/art/2022/3/17/art_13314_539906.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -3397,7 +3553,7 @@
         "url": "https://zhejiang.chinatax.gov.cn/art/2025/1/21/art_22104_630903.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -3410,7 +3566,7 @@
         "url": "https://zhejiang.chinatax.gov.cn/art/2022/3/17/art_13314_539906.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -3521,7 +3677,7 @@
         "url": "https://zhejiang.chinatax.gov.cn/art/2025/1/21/art_22104_630903.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -3534,7 +3690,7 @@
         "url": "https://zhejiang.chinatax.gov.cn/art/2022/3/17/art_13314_539906.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -3646,7 +3802,7 @@
         "url": "https://zhejiang.chinatax.gov.cn/art/2025/1/21/art_22104_630903.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -3659,7 +3815,7 @@
         "url": "https://zhejiang.chinatax.gov.cn/art/2022/3/17/art_13314_539906.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -3773,7 +3929,7 @@
         "url": "https://zhejiang.chinatax.gov.cn/art/2025/1/21/art_22104_630903.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -3786,7 +3942,7 @@
         "url": "https://zhejiang.chinatax.gov.cn/art/2022/3/17/art_13314_539906.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -3871,7 +4027,7 @@
         "url": "https://zhejiang.chinatax.gov.cn/art/2025/1/21/art_22104_630903.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -3884,7 +4040,7 @@
         "url": "https://zhejiang.chinatax.gov.cn/art/2022/3/17/art_13314_539906.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -3969,7 +4125,7 @@
         "url": "https://zhejiang.chinatax.gov.cn/art/2025/1/21/art_22104_630903.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -3982,7 +4138,7 @@
         "url": "https://zhejiang.chinatax.gov.cn/art/2022/3/17/art_13314_539906.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -4067,7 +4223,7 @@
         "url": "https://zhejiang.chinatax.gov.cn/art/2025/1/21/art_22104_630903.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -4080,7 +4236,7 @@
         "url": "https://zhejiang.chinatax.gov.cn/art/2022/3/17/art_13314_539906.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -4165,7 +4321,7 @@
         "url": "https://zhejiang.chinatax.gov.cn/art/2025/1/21/art_22104_630903.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -4178,7 +4334,7 @@
         "url": "https://zhejiang.chinatax.gov.cn/art/2022/3/17/art_13314_539906.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -4263,7 +4419,7 @@
         "url": "https://zhejiang.chinatax.gov.cn/art/2025/1/21/art_22104_630903.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -4276,7 +4432,7 @@
         "url": "https://zhejiang.chinatax.gov.cn/art/2022/3/17/art_13314_539906.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -4361,7 +4517,7 @@
         "url": "https://zhejiang.chinatax.gov.cn/art/2025/1/21/art_22104_630903.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -4374,7 +4530,7 @@
         "url": "https://zhejiang.chinatax.gov.cn/art/2022/3/17/art_13314_539906.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -4486,7 +4642,7 @@
         "url": "https://guangdong.chinatax.gov.cn/gdsw/ssfggds/2026-10/08/content_b40dcb7bf605411fbb12e0f81281dc6b.shtml"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -4507,6 +4663,17 @@
     },
     {
       "city": "广州",
+      "values": {},
+      "source": {
+        "label": "广东省社会养老保险实施细则第五条：缴费年度为7月至次年6月",
+        "url": "https://www.gd.gov.cn/attachment/0/490/490489/138580.pdf"
+      },
+      "from": "2027-01",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "广州",
       "values": {
         "pensionC": 16
       },
@@ -4515,7 +4682,7 @@
         "url": "https://guangdong.chinatax.gov.cn/gdsw/zqsw_tzgg/2024-12/30/content_018b45af0f1947eb81918886a2d9dfd2.shtml"
       },
       "from": "2026-01",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -4556,7 +4723,7 @@
         "url": "https://www.mohrss.gov.cn/fgs/syshehuibaoxianfa/201208/t20120806_28572.html"
       },
       "from": "2026-01",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -4636,6 +4803,30 @@
       "status": "已核验"
     },
     {
+      "city": "广州",
+      "values": {},
+      "source": {
+        "label": "广东省失业保险条例第八条：职工缴费工资下限按参保地最低工资",
+        "url": "https://rsj.gz.gov.cn/zcfg/flfg/content/post_10241930.html"
+      },
+      "from": "2026-09",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "广州",
+      "values": {
+        "unemploymentMin": 2680
+      },
+      "source": {
+        "label": "粤府函〔2026〕188号：9月起各市全日制月最低工资",
+        "url": "https://zhrsj.zhuhai.gov.cn/zc/zxwj/content/post_3935353.html"
+      },
+      "from": "2026-09",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
       "city": "深圳",
       "values": {
         "pensionMin": 5510
@@ -4672,7 +4863,18 @@
         "url": "https://guangdong.chinatax.gov.cn/gdsw/ssfggds/2026-10/08/content_b40dcb7bf605411fbb12e0f81281dc6b.shtml"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "深圳",
+      "values": {},
+      "source": {
+        "label": "广东省社会养老保险实施细则第五条：缴费年度为7月至次年6月",
+        "url": "https://www.gd.gov.cn/attachment/0/490/490489/138580.pdf"
+      },
+      "from": "2027-01",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -4685,7 +4887,7 @@
         "url": "https://guangdong.chinatax.gov.cn/gdsw/zqsw_tzgg/2024-12/30/content_018b45af0f1947eb81918886a2d9dfd2.shtml"
       },
       "from": "2026-01",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -4755,7 +4957,7 @@
         "url": "https://www.mohrss.gov.cn/fgs/syshehuibaoxianfa/201208/t20120806_28572.html"
       },
       "from": "2026-01",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -4787,6 +4989,30 @@
       "to": "2027-12",
       "status": "已核验",
       "plan": "sz2"
+    },
+    {
+      "city": "深圳",
+      "values": {},
+      "source": {
+        "label": "广东省失业保险条例第八条：职工缴费工资下限按参保地最低工资",
+        "url": "https://rsj.gz.gov.cn/zcfg/flfg/content/post_10241930.html"
+      },
+      "from": "2026-09",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "深圳",
+      "values": {
+        "unemploymentMin": 2700
+      },
+      "source": {
+        "label": "粤府函〔2026〕188号：9月起各市全日制月最低工资",
+        "url": "https://zhrsj.zhuhai.gov.cn/zc/zxwj/content/post_3935353.html"
+      },
+      "from": "2026-09",
+      "to": "2027-06",
+      "status": "已核验"
     },
     {
       "city": "珠海",
@@ -4825,7 +5051,18 @@
         "url": "https://guangdong.chinatax.gov.cn/gdsw/ssfggds/2026-10/08/content_b40dcb7bf605411fbb12e0f81281dc6b.shtml"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "珠海",
+      "values": {},
+      "source": {
+        "label": "广东省社会养老保险实施细则第五条：缴费年度为7月至次年6月",
+        "url": "https://www.gd.gov.cn/attachment/0/490/490489/138580.pdf"
+      },
+      "from": "2027-01",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -4838,7 +5075,7 @@
         "url": "https://guangdong.chinatax.gov.cn/gdsw/zqsw_tzgg/2024-12/30/content_018b45af0f1947eb81918886a2d9dfd2.shtml"
       },
       "from": "2026-01",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -4865,7 +5102,72 @@
         "url": "https://www.mohrss.gov.cn/fgs/syshehuibaoxianfa/201208/t20120806_28572.html"
       },
       "from": "2026-01",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "珠海",
+      "values": {},
+      "source": {
+        "label": "广东省失业保险条例第八条：职工缴费工资下限按参保地最低工资",
+        "url": "https://rsj.gz.gov.cn/zcfg/flfg/content/post_10241930.html"
+      },
+      "from": "2026-09",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "珠海",
+      "values": {
+        "pensionP": 8,
+        "pensionC": 16
+      },
+      "source": {
+        "label": "珠海人社：单位职工养老、失业缴费比例",
+        "url": "https://zhrsj.zhuhai.gov.cn/hd/hygq/sb/content/post_3904271.html"
+      },
+      "from": "2026-07",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "珠海",
+      "values": {
+        "unemploymentP": 0.2,
+        "unemploymentC": 0.8
+      },
+      "source": {
+        "label": "珠海人社：单位职工养老、失业缴费比例",
+        "url": "https://zhrsj.zhuhai.gov.cn/hd/hygq/sb/content/post_3904271.html"
+      },
+      "from": "2026-07",
       "to": "2026-12",
+      "status": "已核验"
+    },
+    {
+      "city": "珠海",
+      "values": {
+        "unemploymentMax": 36279
+      },
+      "source": {
+        "label": "珠海社保中心：失业保险上限36279元，下限按本市最低工资",
+        "url": "https://zhsi.zhuhai.gov.cn/zcfg/content/post_3922984.html"
+      },
+      "from": "2026-07",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "珠海",
+      "values": {
+        "unemploymentMin": 2300
+      },
+      "source": {
+        "label": "珠府函〔2026〕135号：9月起全日制月最低工资",
+        "url": "https://www.zhuhai.gov.cn/zw/fggw/qtwj/ztzfwj/content/post_3936303.html"
+      },
+      "from": "2026-09",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -5047,20 +5349,15 @@
         "url": "https://guangdong.chinatax.gov.cn/gdsw/ssfggds/2026-10/08/content_b40dcb7bf605411fbb12e0f81281dc6b.shtml"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
       "city": "佛山",
-      "values": {
-        "pensionMin": 5521,
-        "pensionMax": 27603,
-        "pensionP": 8,
-        "pensionC": 16
-      },
+      "values": {},
       "source": {
-        "label": "广东税务：粤人社发〔2026〕24号，企业养老分期调整",
-        "url": "https://guangdong.chinatax.gov.cn/gdsw/ssfggds/2026-10/08/content_b40dcb7bf605411fbb12e0f81281dc6b.shtml"
+        "label": "广东省社会养老保险实施细则第五条：缴费年度为7月至次年6月",
+        "url": "https://www.gd.gov.cn/attachment/0/490/490489/138580.pdf"
       },
       "from": "2027-01",
       "to": "2027-06",
@@ -5076,7 +5373,7 @@
         "url": "https://guangdong.chinatax.gov.cn/gdsw/zqsw_tzgg/2024-12/30/content_018b45af0f1947eb81918886a2d9dfd2.shtml"
       },
       "from": "2026-01",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -5103,7 +5400,7 @@
         "url": "https://www.mohrss.gov.cn/fgs/syshehuibaoxianfa/201208/t20120806_28572.html"
       },
       "from": "2026-01",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -5121,6 +5418,31 @@
       },
       "from": "2026-01",
       "to": "2026-12",
+      "status": "已核验"
+    },
+    {
+      "city": "佛山",
+      "values": {},
+      "source": {
+        "label": "广东省失业保险条例第八条：职工缴费工资下限按参保地最低工资",
+        "url": "https://rsj.gz.gov.cn/zcfg/flfg/content/post_10241930.html"
+      },
+      "from": "2026-09",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "佛山",
+      "values": {
+        "unemploymentMin": 2300,
+        "unemploymentMax": 31395
+      },
+      "source": {
+        "label": "佛山人社、税务：2026社保年度失业基数下限调整",
+        "url": "https://guangdong.chinatax.gov.cn/gdsw/fssw_tzgg/2026-08/28/content_61192ec020bf49f4a8957e14b0c79049.shtml"
+      },
+      "from": "2026-09",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -5185,7 +5507,18 @@
         "url": "https://guangdong.chinatax.gov.cn/gdsw/ssfggds/2026-10/08/content_b40dcb7bf605411fbb12e0f81281dc6b.shtml"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "惠州",
+      "values": {},
+      "source": {
+        "label": "广东省社会养老保险实施细则第五条：缴费年度为7月至次年6月",
+        "url": "https://www.gd.gov.cn/attachment/0/490/490489/138580.pdf"
+      },
+      "from": "2027-01",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -5198,7 +5531,7 @@
         "url": "https://guangdong.chinatax.gov.cn/gdsw/zqsw_tzgg/2024-12/30/content_018b45af0f1947eb81918886a2d9dfd2.shtml"
       },
       "from": "2026-01",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -5225,7 +5558,7 @@
         "url": "https://www.mohrss.gov.cn/fgs/syshehuibaoxianfa/201208/t20120806_28572.html"
       },
       "from": "2026-01",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -5436,6 +5769,31 @@
       "city": "惠州",
       "values": {},
       "source": {
+        "label": "广东省失业保险条例第八条：职工缴费工资下限按参保地最低工资",
+        "url": "https://rsj.gz.gov.cn/zcfg/flfg/content/post_10241930.html"
+      },
+      "from": "2026-09",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "惠州",
+      "values": {
+        "unemploymentMin": 2040,
+        "unemploymentMax": 28710
+      },
+      "source": {
+        "label": "惠州人社、税务：9月起失业保险下限及上限",
+        "url": "https://guangdong.chinatax.gov.cn/gdsw/hzsw_tzgg/2026-09/04/content_c9f47c61f4a7484dbdb080044222a762.shtml"
+      },
+      "from": "2027-01",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "惠州",
+      "values": {},
+      "source": {
         "label": "惠州公积金：2026年度正式通知，上限34290、比例5%—12%",
         "url": "http://hzgjj.huizhou.gov.cn/zwgk/bmwj/bmxgwj/content/post_5798098.html"
       },
@@ -5529,7 +5887,18 @@
         "url": "https://guangdong.chinatax.gov.cn/gdsw/ssfggds/2026-10/08/content_b40dcb7bf605411fbb12e0f81281dc6b.shtml"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "东莞",
+      "values": {},
+      "source": {
+        "label": "广东省社会养老保险实施细则第五条：缴费年度为7月至次年6月",
+        "url": "https://www.gd.gov.cn/attachment/0/490/490489/138580.pdf"
+      },
+      "from": "2027-01",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -5542,7 +5911,7 @@
         "url": "https://guangdong.chinatax.gov.cn/gdsw/zqsw_tzgg/2024-12/30/content_018b45af0f1947eb81918886a2d9dfd2.shtml"
       },
       "from": "2026-01",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -5569,7 +5938,7 @@
         "url": "https://www.mohrss.gov.cn/fgs/syshehuibaoxianfa/201208/t20120806_28572.html"
       },
       "from": "2026-01",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -5681,6 +6050,56 @@
       "city": "东莞",
       "values": {},
       "source": {
+        "label": "广东省失业保险条例第八条：职工缴费工资下限按参保地最低工资",
+        "url": "https://rsj.gz.gov.cn/zcfg/flfg/content/post_10241930.html"
+      },
+      "from": "2026-09",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "东莞",
+      "values": {
+        "unemploymentMin": 2300
+      },
+      "source": {
+        "label": "粤府函〔2026〕188号：9月起各市全日制月最低工资",
+        "url": "https://zhrsj.zhuhai.gov.cn/zc/zxwj/content/post_3935353.html"
+      },
+      "from": "2026-09",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "东莞",
+      "values": {
+        "unemploymentMin": 2080
+      },
+      "source": {
+        "label": "东莞人社：失业保险上限27702元，9月下限另按新最低工资",
+        "url": "https://dghrss.dg.gov.cn/xwzx/gsgg/tzgg/content/post_4558566.html"
+      },
+      "from": "2026-07",
+      "to": "2026-08",
+      "status": "已核验"
+    },
+    {
+      "city": "东莞",
+      "values": {
+        "unemploymentMax": 27702
+      },
+      "source": {
+        "label": "东莞人社：失业保险上限27702元，9月下限另按新最低工资",
+        "url": "https://dghrss.dg.gov.cn/xwzx/gsgg/tzgg/content/post_4558566.html"
+      },
+      "from": "2026-07",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "东莞",
+      "values": {},
+      "source": {
         "label": "东莞公积金：东公积金通〔2026〕36号，7月上限27700、9月下限分人员",
         "url": "http://dggjj.dg.gov.cn/xwdt/zxdt/content/post_4577715.html"
       },
@@ -5726,7 +6145,18 @@
         "url": "https://guangdong.chinatax.gov.cn/gdsw/ssfggds/2026-10/08/content_b40dcb7bf605411fbb12e0f81281dc6b.shtml"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "中山",
+      "values": {},
+      "source": {
+        "label": "广东省社会养老保险实施细则第五条：缴费年度为7月至次年6月",
+        "url": "https://www.gd.gov.cn/attachment/0/490/490489/138580.pdf"
+      },
+      "from": "2027-01",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -5739,7 +6169,7 @@
         "url": "https://guangdong.chinatax.gov.cn/gdsw/zqsw_tzgg/2024-12/30/content_018b45af0f1947eb81918886a2d9dfd2.shtml"
       },
       "from": "2026-01",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -5766,7 +6196,7 @@
         "url": "https://www.mohrss.gov.cn/fgs/syshehuibaoxianfa/201208/t20120806_28572.html"
       },
       "from": "2026-01",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -5921,6 +6351,31 @@
       "city": "中山",
       "values": {},
       "source": {
+        "label": "广东省失业保险条例第八条：职工缴费工资下限按参保地最低工资",
+        "url": "https://rsj.gz.gov.cn/zcfg/flfg/content/post_10241930.html"
+      },
+      "from": "2026-09",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "中山",
+      "values": {
+        "unemploymentMin": 2300,
+        "unemploymentMax": 29430
+      },
+      "source": {
+        "label": "中山人社、税务：9月起失业保险上下限",
+        "url": "https://guangdong.chinatax.gov.cn/gdsw/sbfxgzcwj/2026-08/31/content_ed9d7f81942a4c098bdbc38050104727.shtml"
+      },
+      "from": "2026-09",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "中山",
+      "values": {},
+      "source": {
         "label": "中山公积金：最低工资调整后的人员适用范围",
         "url": "https://zszfgjj.zs.gov.cn/tzgg/content/post_2646242.html"
       },
@@ -5978,7 +6433,18 @@
         "url": "https://guangdong.chinatax.gov.cn/gdsw/ssfggds/2026-10/08/content_b40dcb7bf605411fbb12e0f81281dc6b.shtml"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "江门",
+      "values": {},
+      "source": {
+        "label": "广东省社会养老保险实施细则第五条：缴费年度为7月至次年6月",
+        "url": "https://www.gd.gov.cn/attachment/0/490/490489/138580.pdf"
+      },
+      "from": "2027-01",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -5991,7 +6457,7 @@
         "url": "https://guangdong.chinatax.gov.cn/gdsw/zqsw_tzgg/2024-12/30/content_018b45af0f1947eb81918886a2d9dfd2.shtml"
       },
       "from": "2026-01",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -6018,7 +6484,7 @@
         "url": "https://www.mohrss.gov.cn/fgs/syshehuibaoxianfa/201208/t20120806_28572.html"
       },
       "from": "2026-01",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -6070,6 +6536,43 @@
       "city": "江门",
       "values": {},
       "source": {
+        "label": "广东省失业保险条例第八条：职工缴费工资下限按参保地最低工资",
+        "url": "https://rsj.gz.gov.cn/zcfg/flfg/content/post_10241930.html"
+      },
+      "from": "2026-09",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "江门",
+      "values": {
+        "unemploymentMin": 2040
+      },
+      "source": {
+        "label": "粤府函〔2026〕188号：9月起各市全日制月最低工资",
+        "url": "https://zhrsj.zhuhai.gov.cn/zc/zxwj/content/post_3935353.html"
+      },
+      "from": "2026-09",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "江门",
+      "values": {
+        "unemploymentMax": 27627
+      },
+      "source": {
+        "label": "江门人社、税务等部门：2026社保年度失业保险上限",
+        "url": "https://guangdong.chinatax.gov.cn/gdsw/jmsw_zcwj/2026-07/14/content_8de7fc89d5b24802ab56b4ff902cd438.shtml"
+      },
+      "from": "2026-07",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "江门",
+      "values": {},
+      "source": {
         "label": "江门公积金：江房金字〔2026〕25号，下限分人员执行",
         "url": "https://www.jiangmen.gov.cn/bmpd/jmszfhcxjsj/zfgl/gjjzc/gjzc/content/post_3544755.html"
       },
@@ -6115,7 +6618,18 @@
         "url": "https://guangdong.chinatax.gov.cn/gdsw/ssfggds/2026-10/08/content_b40dcb7bf605411fbb12e0f81281dc6b.shtml"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "肇庆",
+      "values": {},
+      "source": {
+        "label": "广东省社会养老保险实施细则第五条：缴费年度为7月至次年6月",
+        "url": "https://www.gd.gov.cn/attachment/0/490/490489/138580.pdf"
+      },
+      "from": "2027-01",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -6128,7 +6642,7 @@
         "url": "https://guangdong.chinatax.gov.cn/gdsw/zqsw_tzgg/2024-12/30/content_018b45af0f1947eb81918886a2d9dfd2.shtml"
       },
       "from": "2026-01",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -6155,7 +6669,7 @@
         "url": "https://www.mohrss.gov.cn/fgs/syshehuibaoxianfa/201208/t20120806_28572.html"
       },
       "from": "2026-01",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -6204,6 +6718,30 @@
       "status": "已核验"
     },
     {
+      "city": "肇庆",
+      "values": {},
+      "source": {
+        "label": "广东省失业保险条例第八条：职工缴费工资下限按参保地最低工资",
+        "url": "https://rsj.gz.gov.cn/zcfg/flfg/content/post_10241930.html"
+      },
+      "from": "2026-09",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "肇庆",
+      "values": {
+        "unemploymentMin": 2040
+      },
+      "source": {
+        "label": "粤府函〔2026〕188号：9月起各市全日制月最低工资",
+        "url": "https://zhrsj.zhuhai.gov.cn/zc/zxwj/content/post_3935353.html"
+      },
+      "from": "2027-01",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
       "city": "石家庄",
       "values": {
         "pensionMin": 4076,
@@ -6232,7 +6770,7 @@
         "url": "https://rsj.lf.gov.cn/ecdomain/fileHandle.do?action=read&infoChecked=0&objectID=20260820101922548"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -6329,7 +6867,7 @@
         "url": "https://rsj.lf.gov.cn/ecdomain/fileHandle.do?action=read&infoChecked=0&objectID=20260820101922548"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -6361,7 +6899,7 @@
         "url": "https://rsj.lf.gov.cn/ecdomain/fileHandle.do?action=read&infoChecked=0&objectID=20260820101922548"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -6393,7 +6931,7 @@
         "url": "https://rsj.lf.gov.cn/ecdomain/fileHandle.do?action=read&infoChecked=0&objectID=20260820101922548"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -6425,7 +6963,7 @@
         "url": "https://rsj.lf.gov.cn/ecdomain/fileHandle.do?action=read&infoChecked=0&objectID=20260820101922548"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -6457,7 +6995,7 @@
         "url": "https://rsj.lf.gov.cn/ecdomain/fileHandle.do?action=read&infoChecked=0&objectID=20260820101922548"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -6515,7 +7053,7 @@
         "url": "https://rsj.lf.gov.cn/ecdomain/fileHandle.do?action=read&infoChecked=0&objectID=20260820101922548"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -6547,7 +7085,7 @@
         "url": "https://rsj.lf.gov.cn/ecdomain/fileHandle.do?action=read&infoChecked=0&objectID=20260820101922548"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -6579,7 +7117,7 @@
         "url": "https://rsj.lf.gov.cn/ecdomain/fileHandle.do?action=read&infoChecked=0&objectID=20260820101922548"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -6611,7 +7149,7 @@
         "url": "https://rsj.lf.gov.cn/ecdomain/fileHandle.do?action=read&infoChecked=0&objectID=20260820101922548"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -6657,7 +7195,7 @@
         "url": "https://rsj.lf.gov.cn/ecdomain/fileHandle.do?action=read&infoChecked=0&objectID=20260820101922548"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -6689,7 +7227,7 @@
         "url": "https://rsj.lf.gov.cn/ecdomain/fileHandle.do?action=read&infoChecked=0&objectID=20260820101922548"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -6759,7 +7297,7 @@
         "url": "https://rsj.lf.gov.cn/ecdomain/fileHandle.do?action=read&infoChecked=0&objectID=20260820101922548"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -6791,7 +7329,7 @@
         "url": "https://rsj.lf.gov.cn/ecdomain/fileHandle.do?action=read&infoChecked=0&objectID=20260820101922548"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -6900,11 +7438,36 @@
         "injuryMax": 36348
       },
       "source": {
-        "label": "北京2026五险基数",
-        "url": "https://rsj.beijing.gov.cn/xxgk/2024zcjd/202608/t20260821_4831476.html"
+        "label": "北京人社等三部门：2026年度各项社会保险缴费工资基数上下限",
+        "url": "https://rsj.beijing.gov.cn/xxgk/2024zcwj/202608/t20260821_4831461.html"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "北京",
+      "values": {},
+      "source": {
+        "label": "北京海淀人社：社保缴费年度和工资基数核定，第6、8页",
+        "url": "https://zyk.bjhd.gov.cn/zwdt/tdzt/2018/csrlsb/sbhnz/202612/P020261224510726435453.pdf"
+      },
+      "from": "2027-01",
+      "to": "2027-06",
+      "status": "已核验"
+    },
+    {
+      "city": "北京",
+      "values": {
+        "pensionP": 8,
+        "pensionC": 16
+      },
+      "source": {
+        "label": "北京房山政务：城镇职工养老保险缴费比例",
+        "url": "https://www.bjfsh.gov.cn/zsk/zcwd/202608/t20260818_40116625.shtml"
+      },
+      "from": "2027-01",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -7006,7 +7569,7 @@
         "url": "https://tianjin.chinatax.gov.cn/11200000000/0300/030002/20211009154650282.shtml"
       },
       "from": "2026-07",
-      "to": "2026-12",
+      "to": "2027-06",
       "status": "已核验"
     },
     {
@@ -7655,6 +8218,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://dghrss.dg.gov.cn/xwzx/gsgg/tzgg/content/post_4558566.html",
+      "files": [
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://dsj.weihai.gov.cn/art/2026/10/30/art_19162_6710827.html",
       "files": [
         "content/articles/article39.md"
@@ -7921,6 +8492,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://guangdong.chinatax.gov.cn/gdsw/fssw_tzgg/2026-08/28/content_61192ec020bf49f4a8957e14b0c79049.shtml",
+      "files": [
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://guangdong.chinatax.gov.cn/gdsw/hzsw_gkwj/2025-12/11/content_e5065243847d4b23a370554853ced49c.shtml",
       "files": [
         "public/assets/city-policies.js"
@@ -7946,6 +8525,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://guangdong.chinatax.gov.cn/gdsw/hzsw_tzgg/2026-09/04/content_c9f47c61f4a7484dbdb080044222a762.shtml",
+      "files": [
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://guangdong.chinatax.gov.cn/gdsw/hzsw_tzgg/2026-11/30/content_b103276aedbe492990538b5a7268ddb1.shtml",
       "files": [
         "content/articles/article99.md"
@@ -7954,9 +8541,25 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://guangdong.chinatax.gov.cn/gdsw/jmsw_zcwj/2026-07/14/content_8de7fc89d5b24802ab56b4ff902cd438.shtml",
+      "files": [
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://guangdong.chinatax.gov.cn/gdsw/jysw_tpxw/2019-01/16/content_13bb687d098e4e2ebefb03d6f33fa104.shtml",
       "files": [
         "content/policies/housing-rent-deduction.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://guangdong.chinatax.gov.cn/gdsw/sbfxgzcwj/2026-08/31/content_ed9d7f81942a4c098bdbc38050104727.shtml",
+      "files": [
+        "public/assets/city-policies.js"
       ],
       "discovery": false,
       "authority": "official-domain"
@@ -8802,7 +9405,14 @@
     {
       "url": "https://rsj.beijing.gov.cn/xxgk/2024zcjd/202608/t20260821_4831476.html",
       "files": [
-        "content/cities/beijing.md",
+        "content/cities/beijing.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://rsj.beijing.gov.cn/xxgk/2024zcwj/202608/t20260821_4831461.html",
+      "files": [
         "public/assets/city-policies.js"
       ],
       "discovery": false,
@@ -8846,6 +9456,14 @@
         "public/data/official-sites.json"
       ],
       "discovery": true,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://rsj.gz.gov.cn/zcfg/flfg/content/post_10241930.html",
+      "files": [
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
       "authority": "official-domain"
     },
     {
@@ -9781,6 +10399,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://www.bjfsh.gov.cn/zsk/zcwd/202608/t20260818_40116625.shtml",
+      "files": [
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://www.bjft.gov.cn/fengtaishibao/html/2026-12/04/content_9503_20077953.htm",
       "files": [
         "content/articles/article107.md"
@@ -9948,6 +10574,14 @@
     },
     {
       "url": "https://www.gc.gov.cn/attachments/1/202501/08/%E3%80%8A%E7%9F%B3%E5%AE%B6%E5%BA%84%E5%B8%82%E7%94%9F%E8%82%B2%E4%BF%9D%E9%99%A9%E5%92%8C%E8%81%8C%E5%B7%A5%E5%9F%BA%E6%9C%AC%E5%8C%BB%E7%96%97%E4%BF%9D%E9%99%A9%E5%90%88%E5%B9%B6%E5%AE%9E%E6%96%BD%E7%BB%86%E5%88%99%E7%9A%84%E9%80%9A%E7%9F%A5%E3%80%8B%E7%9F%B3%E5%8C%BB%E4%BF%9D%E8%A7%84%E3%80%942025%E3%80%951%E5%8F%B720250108141747807.pdf",
+      "files": [
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://www.gd.gov.cn/attachment/0/490/490489/138580.pdf",
       "files": [
         "public/assets/city-policies.js"
       ],
@@ -10166,6 +10800,14 @@
     },
     {
       "url": "https://www.jiangmen.gov.cn/bmpd/jmszfhcxjsj/zfgl/gjjzc/gjzc/content/post_3544755.html",
+      "files": [
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://www.jiangsu.gov.cn/art/2020/6/10/art_46143_9204372.html",
       "files": [
         "public/assets/city-policies.js"
       ],
@@ -11442,6 +12084,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://www.zhuhai.gov.cn/zw/fggw/qtwj/ztzfwj/content/post_3936303.html",
+      "files": [
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://www.zjb.zj.gov.cn/bbdt/bbdt/art/2026/art_0cc1f54c156c470a8eb1c979ae6ff996.html",
       "files": [
         "content/articles/article72.md"
@@ -11728,6 +12378,30 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://zhrsj.zhuhai.gov.cn/hd/hygq/sb/content/post_3904271.html",
+      "files": [
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://zhrsj.zhuhai.gov.cn/zc/zxwj/content/post_3935353.html",
+      "files": [
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://zhsi.zhuhai.gov.cn/zcfg/content/post_3922984.html",
+      "files": [
+        "public/assets/city-policies.js"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://zhsi.zhuhai.gov.cn/zcjd/content/mpost_3863065.html",
       "files": [
         "public/assets/city-policies.js"
@@ -11827,6 +12501,14 @@
       "url": "https://zwfw.gansu.gov.cn/zhuoni/zxgg/art/2026/art_aeb5c182550742a89010ff23bfb15696.html",
       "files": [
         "content/articles/article119.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://zyk.bjhd.gov.cn/zwdt/tdzt/2018/csrlsb/sbhnz/202612/P020261224510726435453.pdf",
+      "files": [
+        "public/assets/city-policies.js"
       ],
       "discovery": false,
       "authority": "official-domain"
