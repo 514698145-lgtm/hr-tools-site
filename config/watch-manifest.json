@@ -150,6 +150,10 @@
       "sha256": "cd1f0edc0a7cdcf05c0e2a894bbf65b516827b8f60547b277975adf5c8921339"
     },
     {
+      "path": "content/articles/article127.md",
+      "sha256": "6def49ef9397ca3df84ace1739d27d6cc2db4b09f11f45ffb8faba18123db2d4"
+    },
+    {
       "path": "content/articles/article13.md",
       "sha256": "0f89645a872106d9da912476a5c5e89b875febd0a58f7ecfd05e3f70347f6baa"
     },
@@ -1593,6 +1597,12 @@
     },
     {
       "path": "content/articles/article126.md",
+      "status": "published",
+      "checkedAt": "",
+      "reviewAfter": ""
+    },
+    {
+      "path": "content/articles/article127.md",
       "status": "published",
       "checkedAt": "",
       "reviewAfter": ""
@@ -7715,6 +7725,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://app.www.gov.cn/govdata/gov/202501/02/523227/article.html",
+      "files": [
+        "content/articles/article127.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://app.www.gov.cn/govdata/gov/202505/03/528290/article.html",
       "files": [
         "content/policies/maternity-leave.md",
@@ -8138,6 +8156,14 @@
       "url": "https://chinajob.mohrss.gov.cn/h5/c/2026-11-06/631985.shtml",
       "files": [
         "content/policies/personnel-file-transfer.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml",
+      "files": [
+        "content/articles/article127.md"
       ],
       "discovery": false,
       "authority": "official-domain"
@@ -9680,6 +9706,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://rsj.sh.gov.cn/tmsztc_17502/20260112/t0035_1437896.html",
+      "files": [
+        "content/articles/article127.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://rsj.sh.gov.cn/trdgzbldfqk_17404/20261014/t0035_1444185.html",
       "files": [
         "content/articles/article82.md"
@@ -10272,6 +10306,14 @@
       "url": "https://www.audit.gov.cn/n7/n34/n58/c109667/content.html",
       "files": [
         "content/articles/article37.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://www.bdzgh.gov.cn/?cid=16&id=10837&m=show",
+      "files": [
+        "content/articles/article127.md"
       ],
       "discovery": false,
       "authority": "official-domain"
@@ -11450,6 +11492,14 @@
       "authority": "official-domain"
     },
     {
+      "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_d9aa750028b14b99a776cb93726a360d.html",
+      "files": [
+        "content/articles/article127.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_e81d115419b4463ebb59ec46467fb136.html",
       "files": [
         "content/articles/article115.md",
@@ -11663,6 +11713,14 @@
       "url": "https://www.shzfgjj.cn/static/kfzl/zl-kuofu.html",
       "files": [
         "public/assets/input-rules.js"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5354240030805689.html",
+      "files": [
+        "content/articles/article127.md"
       ],
       "discovery": false,
       "authority": "manual-verification-required"
@@ -12003,6 +12061,14 @@
       "url": "https://www.wuhan.gov.cn/hdjl/rdhy/202611/t20261104_2874163.shtml",
       "files": [
         "content/articles/article81.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://www.wuhan.gov.cn/zwgk/tzgg/202612/t20261229_2904611.shtml",
+      "files": [
+        "content/articles/article127.md"
       ],
       "discovery": false,
       "authority": "official-domain"
