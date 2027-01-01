@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {tools,calculate,calculateBatch} from '../public/assets/calculators.js';
 import {inputRule} from '../public/assets/input-rules.js';
 test('公积金本地档位、跨行范围与省市校验',()=>{
- const rows=calculateBatch('five-insurances-housing-fund',[{province:'上海市',city:'上海',wage:10000,fundRate:7},{province:'上海市',city:'上海',wage:10000,fundRate:8},{city:'上海',wage:10000,fundRate:5.5},{city:'北京',wage:10000,fundRate:12},{province:'江苏省',city:'北京',wage:10000}]);
+ const rows=calculateBatch('five-insurances-housing-fund',[{province:'上海市',city:'上海',wage:10000,fundRate:7},{province:'上海市',city:'上海',wage:10000,fundRate:8},{city:'上海',wage:10000,fundRate:5.5},{city:'北京',wage:10000,fundRate:12},{province:'江苏省',city:'北京',wage:10000}].map(row=>({...row,month:'2026-12'})));
  assert.ok(rows[0].result);assert.match(rows[1].error,/仅可填/);assert.ok(rows[2].error);assert.ok(rows[3].result);assert.match(rows[4].error,/省份/);
 });
 test('工资不被基数上下限拒绝；不伪造缺依据的政策区间',()=>{
