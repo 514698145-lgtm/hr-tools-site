@@ -154,6 +154,10 @@
       "sha256": "6def49ef9397ca3df84ace1739d27d6cc2db4b09f11f45ffb8faba18123db2d4"
     },
     {
+      "path": "content/articles/article128.md",
+      "sha256": "1958fa62a33cba8528891e3b4dc45ace47db343d167aa2d5e5c413a57a60aab3"
+    },
+    {
       "path": "content/articles/article13.md",
       "sha256": "0f89645a872106d9da912476a5c5e89b875febd0a58f7ecfd05e3f70347f6baa"
     },
@@ -1603,6 +1607,12 @@
     },
     {
       "path": "content/articles/article127.md",
+      "status": "published",
+      "checkedAt": "",
+      "reviewAfter": ""
+    },
+    {
+      "path": "content/articles/article128.md",
       "status": "published",
       "checkedAt": "",
       "reviewAfter": ""
@@ -9250,6 +9260,46 @@
       "authority": "manual-verification-required"
     },
     {
+      "url": "https://kjs.mof.gov.cn/zhengcefabu/201401/P020140129581324496497.pdf",
+      "files": [
+        "content/articles/article128.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://kjs.mof.gov.cn/zhengcefabu/202608/t20260805_3994927.htm",
+      "files": [
+        "content/articles/article128.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://kjs.mof.gov.cn/zhengcefabu/202612/P020261228506169512362.pdf",
+      "files": [
+        "content/articles/article128.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://kjs.mof.gov.cn/zhengcefabu/202612/t20261225_4007326.htm",
+      "files": [
+        "content/articles/article128.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
+      "url": "https://kjs.mof.gov.cn/zhengcejiedu/202612/t20261230_4007689.htm",
+      "files": [
+        "content/articles/article128.md"
+      ],
+      "discovery": false,
+      "authority": "official-domain"
+    },
+    {
       "url": "https://liaoning.chinatax.gov.cn/art/2026/10/23/art_316_177496.html",
       "files": [
         "content/articles/article26.md"
@@ -10113,6 +10163,22 @@
       "files": [
         "content/policies/annual-leave-proration.md",
         "content/policies/annual-leave.md"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225160457.PDF",
+      "files": [
+        "content/articles/article128.md"
+      ],
+      "discovery": false,
+      "authority": "manual-verification-required"
+    },
+    {
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225160459.PDF",
+      "files": [
+        "content/articles/article128.md"
       ],
       "discovery": false,
       "authority": "manual-verification-required"
